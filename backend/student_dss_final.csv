@@ -1,0 +1,1045 @@
+G1,G2,G3,studytime,absences,famsup,activities,Profil_Siswa,Kategori_DT,TOPSIS_Score,Prob_Rendah,Prob_Sedang,Prob_Tinggi,Jml_Rekomendasi,Prioritas_1,Prioritas_2,Prioritas_3
+5.0,6.0,6.0,2,6,0,0,Low Engagement,Rendah,0.879,0.359,0.301,0.34,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+5.0,5.0,6.0,2,4,1,0,Low Engagement,Rendah,0.895,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+7.0,8.0,10.0,2,10,0,0,Low Engagement,Rendah,0.822,0.587,0.303,0.11,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+15.0,14.0,15.0,3,2,1,1,High Performer,Tinggi,0.951,0.203,0.312,0.485,0,Sudah Optimal,-,-
+6.0,10.0,10.0,2,4,1,0,Low Engagement,Rendah,0.89,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+15.0,15.0,15.0,2,10,1,1,High Performer,Rendah,0.846,0.359,0.301,0.34,1,Kurangi Absensi,-,-
+12.0,12.0,11.0,2,0,0,0,Passive Average,Tinggi,0.909,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+6.0,5.0,6.0,2,6,1,0,Low Engagement,Rendah,0.881,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+16.0,18.0,19.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+14.0,15.0,15.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+10.0,8.0,9.0,2,0,1,0,Low Engagement,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+10.0,12.0,12.0,3,4,1,1,Struggling but Diligent,Tinggi,0.934,0.203,0.312,0.485,0,Sudah Optimal,-,-
+14.0,14.0,14.0,1,2,1,1,High Performer,Rendah,0.867,0.359,0.301,0.34,2,Tambah Jam Belajar,Kurangi Alkohol Weekend,-
+10.0,10.0,11.0,2,2,1,0,Low Engagement,Rendah,0.9,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+14.0,16.0,16.0,3,0,1,0,High Performer,Tinggi,0.939,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+14.0,14.0,14.0,1,4,1,0,High Performer,Rendah,0.862,0.359,0.301,0.34,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+13.0,14.0,14.0,3,6,1,1,High Performer,Tinggi,0.907,0.203,0.312,0.485,0,Sudah Optimal,-,-
+8.0,10.0,10.0,2,4,1,1,Struggling but Diligent,Rendah,0.905,0.359,0.301,0.34,0,Sudah Optimal,-,-
+6.0,5.0,5.0,1,16,1,1,Struggling but Diligent,Rendah,0.743,0.817,0.183,0.0,4,Kurangi Alkohol Weekend,Kurangi Absensi,Tambah Jam Belajar
+8.0,10.0,10.0,1,4,0,1,Struggling but Diligent,Rendah,0.858,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+13.0,14.0,15.0,2,0,0,0,Passive Average,Tinggi,0.909,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+12.0,15.0,15.0,1,0,1,0,High Performer,Rendah,0.879,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+15.0,15.0,16.0,2,2,0,1,Passive Average,Rendah,0.894,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+13.0,13.0,12.0,2,0,1,1,High Performer,Sedang,0.871,0.0,1.0,0.0,2,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,-
+10.0,9.0,8.0,3,2,1,1,Struggling but Diligent,Tinggi,0.951,0.203,0.312,0.485,0,Sudah Optimal,-,-
+6.0,9.0,8.0,1,14,1,0,Low Engagement,Rendah,0.775,0.817,0.183,0.0,4,Kurangi Absensi,Tambah Jam Belajar,Kurangi Alkohol Weekend
+12.0,12.0,11.0,1,2,1,0,Low Engagement,Rendah,0.87,0.359,0.301,0.34,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+15.0,16.0,15.0,1,4,0,0,Passive Average,Sedang,0.831,0.422,0.423,0.155,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+11.0,11.0,11.0,2,4,1,1,Struggling but Diligent,Rendah,0.905,0.359,0.301,0.34,0,Sudah Optimal,-,-
+10.0,12.0,11.0,2,16,1,1,Struggling but Diligent,Rendah,0.694,0.671,0.2,0.13,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+9.0,11.0,12.0,2,0,1,0,Low Engagement,Sedang,0.845,0.0,1.0,0.0,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+17.0,16.0,17.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+17.0,16.0,16.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+8.0,10.0,12.0,2,0,0,1,Struggling but Diligent,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+12.0,14.0,15.0,1,0,1,0,High Performer,Rendah,0.879,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+8.0,7.0,6.0,1,0,1,1,Struggling but Diligent,Tinggi,0.886,0.192,0.308,0.501,1,Tambah Jam Belajar,-,-
+15.0,16.0,18.0,3,2,1,1,High Performer,Tinggi,0.951,0.203,0.312,0.485,0,Sudah Optimal,-,-
+15.0,16.0,15.0,3,7,1,1,High Performer,Tinggi,0.902,0.203,0.312,0.485,1,Kurangi Absensi,-,-
+12.0,12.0,11.0,3,2,1,1,High Performer,Tinggi,0.951,0.203,0.312,0.485,0,Sudah Optimal,-,-
+14.0,13.0,13.0,1,8,1,1,High Performer,Rendah,0.845,0.359,0.301,0.34,2,Tambah Jam Belajar,Kurangi Absensi,-
+7.0,10.0,11.0,2,25,1,1,Struggling but Diligent,Sedang,0.673,0.438,0.453,0.109,1,Kurangi Absensi,-,-
+12.0,12.0,12.0,1,8,1,0,Low Engagement,Rendah,0.808,0.587,0.303,0.11,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+19.0,18.0,18.0,2,2,1,1,High Performer,Rendah,0.916,0.359,0.301,0.34,0,Sudah Optimal,-,-
+8.0,8.0,11.0,1,0,1,0,Low Engagement,Rendah,0.879,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+10.0,10.0,9.0,2,14,0,1,Struggling but Diligent,Rendah,0.794,0.671,0.2,0.13,3,Kurangi Absensi,Kurangi Alkohol Hari Kerja,Tingkatkan Dukungan Keluarga
+8.0,8.0,6.0,2,8,1,1,Struggling but Diligent,Rendah,0.871,0.359,0.301,0.34,1,Kurangi Absensi,-,-
+11.0,12.0,11.0,2,12,1,0,Low Engagement,Sedang,0.799,0.438,0.453,0.109,3,Kurangi Alkohol Weekend,Kurangi Absensi,Ikut Aktivitas Positif
+19.0,19.0,20.0,4,4,0,1,High Performer,Tinggi,0.946,0.203,0.312,0.485,1,Tingkatkan Dukungan Keluarga,-,-
+15.0,15.0,14.0,2,2,1,0,High Performer,Sedang,0.889,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+7.0,7.0,7.0,2,2,1,1,Struggling but Diligent,Rendah,0.916,0.359,0.301,0.34,0,Sudah Optimal,-,-
+12.0,13.0,13.0,2,2,1,0,High Performer,Sedang,0.877,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+11.0,13.0,13.0,2,2,1,0,High Performer,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+11.0,11.0,10.0,1,6,0,0,Low Engagement,Sedang,0.805,0.422,0.423,0.155,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+8.0,10.0,11.0,1,0,1,0,Low Engagement,Rendah,0.857,0.485,0.303,0.211,4,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+10.0,13.0,13.0,1,6,0,0,Passive Average,Sedang,0.783,0.422,0.423,0.155,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+8.0,9.0,10.0,2,8,0,1,Struggling but Diligent,Rendah,0.869,0.359,0.301,0.34,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+14.0,15.0,15.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+14.0,15.0,15.0,2,4,1,1,High Performer,Rendah,0.905,0.359,0.301,0.34,0,Sudah Optimal,-,-
+9.0,10.0,9.0,2,2,1,1,Struggling but Diligent,Rendah,0.916,0.359,0.301,0.34,0,Sudah Optimal,-,-
+15.0,16.0,16.0,2,2,1,0,High Performer,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+10.0,11.0,11.0,2,6,1,1,Struggling but Diligent,Sedang,0.862,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+10.0,8.0,11.0,1,6,1,1,Struggling but Diligent,Sedang,0.752,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+8.0,10.0,9.0,2,4,0,1,Struggling but Diligent,Rendah,0.903,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+10.0,9.0,9.0,3,2,1,1,Struggling but Diligent,Sedang,0.882,0.422,0.423,0.155,2,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,-
+10.0,10.0,10.0,2,0,0,1,Struggling but Diligent,Sedang,0.87,0.249,0.534,0.217,3,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Tingkatkan Dukungan Keluarga
+16.0,15.0,15.0,2,2,1,1,High Performer,Rendah,0.91,0.359,0.301,0.34,0,Sudah Optimal,-,-
+13.0,13.0,12.0,4,4,1,1,High Performer,Sedang,0.782,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+7.0,7.0,6.0,4,4,1,0,Low Engagement,Tinggi,0.923,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+8.0,9.0,8.0,2,2,1,0,Low Engagement,Rendah,0.886,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+16.0,16.0,16.0,4,12,1,0,High Performer,Rendah,0.82,0.671,0.2,0.13,4,Kurangi Absensi,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+13.0,15.0,15.0,4,0,1,0,High Performer,Tinggi,0.954,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+10.0,10.0,10.0,4,0,0,0,Low Engagement,Tinggi,0.951,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+8.0,6.0,5.0,2,2,1,0,Low Engagement,Sedang,0.86,0.422,0.423,0.155,3,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+12.0,12.0,14.0,1,2,0,1,Passive Average,Sedang,0.867,0.422,0.423,0.155,3,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Tingkatkan Dukungan Keluarga
+11.0,12.0,11.0,2,54,1,1,Struggling but Diligent,Rendah,0.312,0.671,0.2,0.13,3,Kurangi Absensi,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja
+9.0,9.0,10.0,2,6,1,1,Struggling but Diligent,Sedang,0.862,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+11.0,11.0,10.0,4,8,0,1,Struggling but Diligent,Tinggi,0.897,0.203,0.312,0.485,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+11.0,11.0,11.0,4,0,0,0,Low Engagement,Tinggi,0.92,0.089,0.391,0.519,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+8.0,8.0,10.0,1,2,1,1,Struggling but Diligent,Rendah,0.881,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+5.0,5.0,5.0,2,12,1,0,Low Engagement,Sedang,0.819,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+10.0,12.0,12.0,1,2,1,1,Struggling but Diligent,Rendah,0.867,0.359,0.301,0.34,2,Tambah Jam Belajar,Kurangi Alkohol Weekend,-
+11.0,10.0,11.0,3,4,0,0,Low Engagement,Tinggi,0.912,0.203,0.312,0.485,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+7.0,6.0,6.0,2,10,1,0,Low Engagement,Rendah,0.844,0.359,0.301,0.34,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+15.0,15.0,15.0,2,4,0,1,Passive Average,Rendah,0.884,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+9.0,10.0,10.0,2,2,1,1,Struggling but Diligent,Sedang,0.884,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+7.0,9.0,8.0,2,6,0,0,Low Engagement,Sedang,0.855,0.422,0.423,0.155,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+8.0,7.0,6.0,2,4,1,0,Low Engagement,Rendah,0.89,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+13.0,14.0,14.0,3,4,1,1,High Performer,Tinggi,0.907,0.203,0.312,0.485,1,Kurangi Alkohol Weekend,-,-
+11.0,10.0,10.0,2,12,0,1,Struggling but Diligent,Sedang,0.827,0.438,0.453,0.109,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+8.0,6.0,7.0,2,18,1,0,Low Engagement,Rendah,0.708,0.671,0.2,0.13,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Kurangi Absensi
+7.0,7.0,8.0,3,0,1,0,Low Engagement,Tinggi,0.912,0.115,0.285,0.6,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+16.0,17.0,18.0,1,4,0,1,Passive Average,Rendah,0.858,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+7.0,6.0,6.0,2,4,1,0,Low Engagement,Sedang,0.868,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+11.0,10.0,10.0,2,0,1,1,Struggling but Diligent,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+11.0,13.0,14.0,4,6,1,1,High Performer,Tinggi,0.924,0.203,0.312,0.485,0,Sudah Optimal,-,-
+7.0,10.0,10.0,4,2,1,1,Struggling but Diligent,Tinggi,0.974,0.203,0.312,0.485,0,Sudah Optimal,-,-
+11.0,15.0,15.0,1,2,1,1,High Performer,Rendah,0.881,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+8.0,9.0,10.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+11.0,14.0,14.0,1,6,0,1,Passive Average,Rendah,0.856,0.359,0.301,0.34,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+7.0,9.0,8.0,3,0,1,0,Low Engagement,Tinggi,0.939,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+7.0,7.0,5.0,1,14,1,1,Struggling but Diligent,Rendah,0.701,0.817,0.183,0.0,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+16.0,17.0,17.0,3,0,1,1,High Performer,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+10.0,13.0,14.0,1,4,1,1,Struggling but Diligent,Rendah,0.873,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+7.0,6.0,6.0,2,26,1,0,Low Engagement,Sedang,0.661,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+16.0,18.0,18.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+10.0,11.0,11.0,4,10,0,0,Low Engagement,Tinggi,0.864,0.203,0.312,0.485,3,Kurangi Absensi,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+7.0,8.0,8.0,4,8,1,0,Low Engagement,Tinggi,0.888,0.203,0.312,0.485,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+16.0,18.0,18.0,3,2,1,1,High Performer,Tinggi,0.951,0.203,0.312,0.485,0,Sudah Optimal,-,-
+10.0,13.0,13.0,4,6,1,1,High Performer,Sedang,0.826,0.422,0.423,0.155,2,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,-
+14.0,15.0,16.0,3,4,1,1,High Performer,Tinggi,0.934,0.203,0.312,0.485,0,Sudah Optimal,-,-
+18.0,19.0,19.0,1,6,0,1,Passive Average,Rendah,0.859,0.359,0.301,0.34,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+7.0,10.0,10.0,3,0,1,1,Struggling but Diligent,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+10.0,13.0,13.0,2,6,0,1,Passive Average,Rendah,0.888,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+18.0,19.0,19.0,1,10,0,0,Passive Average,Rendah,0.822,0.359,0.301,0.34,4,Tambah Jam Belajar,Kurangi Absensi,Ikut Aktivitas Positif
+9.0,9.0,9.0,2,8,0,1,Struggling but Diligent,Rendah,0.869,0.359,0.301,0.34,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+15.0,15.0,16.0,2,2,1,1,High Performer,Rendah,0.91,0.359,0.301,0.34,0,Sudah Optimal,-,-
+11.0,13.0,14.0,2,2,1,1,High Performer,Rendah,0.916,0.359,0.301,0.34,0,Sudah Optimal,-,-
+13.0,14.0,13.0,1,0,0,1,Passive Average,Tinggi,0.885,0.192,0.308,0.501,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+9.0,7.0,8.0,2,20,1,1,Struggling but Diligent,Sedang,0.718,0.438,0.453,0.109,2,Kurangi Alkohol Weekend,Kurangi Absensi,-
+14.0,13.0,13.0,1,6,0,0,Passive Average,Rendah,0.85,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+16.0,15.0,15.0,2,2,0,0,Passive Average,Rendah,0.899,0.359,0.301,0.34,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+16.0,14.0,15.0,4,6,1,1,High Performer,Tinggi,0.916,0.203,0.312,0.485,0,Sudah Optimal,-,-
+13.0,13.0,13.0,2,2,1,1,High Performer,Rendah,0.91,0.359,0.301,0.34,0,Sudah Optimal,-,-
+14.0,11.0,13.0,1,18,1,1,Struggling but Diligent,Rendah,0.729,0.663,0.107,0.231,3,Kurangi Alkohol Weekend,Kurangi Absensi,Tambah Jam Belajar
+8.0,7.0,8.0,2,0,0,0,Low Engagement,Tinggi,0.909,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+13.0,13.0,12.0,1,0,0,0,Passive Average,Sedang,0.846,0.305,0.518,0.177,4,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar,Ikut Aktivitas Positif
+7.0,10.0,11.0,2,0,0,1,Struggling but Diligent,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+7.0,8.0,9.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+7.0,4.0,12.0,1,0,1,1,Struggling but Diligent,Sedang,0.882,0.115,0.585,0.3,1,Tambah Jam Belajar,-,-
+18.0,18.0,18.0,1,8,0,1,Passive Average,Rendah,0.797,0.587,0.303,0.11,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+12.0,11.0,12.0,3,0,1,0,High Performer,Tinggi,0.916,0.115,0.285,0.6,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+8.0,11.0,12.0,1,0,1,1,Struggling but Diligent,Sedang,0.882,0.115,0.585,0.3,1,Tambah Jam Belajar,-,-
+10.0,13.0,12.0,1,12,1,0,Low Engagement,Rendah,0.794,0.817,0.183,0.0,4,Tambah Jam Belajar,Kurangi Absensi,Kurangi Alkohol Weekend
+12.0,11.0,11.0,1,16,0,0,Low Engagement,Rendah,0.745,0.817,0.183,0.0,5,Kurangi Alkohol Weekend,Kurangi Absensi,Tambah Jam Belajar
+9.0,11.0,12.0,2,0,1,0,Low Engagement,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+11.0,11.0,12.0,3,0,1,1,Struggling but Diligent,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+10.0,11.0,12.0,2,0,0,0,Low Engagement,Sedang,0.864,0.249,0.534,0.217,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+4.0,11.0,12.0,1,0,1,1,Struggling but Diligent,Tinggi,0.886,0.192,0.308,0.501,1,Tambah Jam Belajar,-,-
+14.0,12.0,12.0,2,0,0,0,Passive Average,Tinggi,0.89,0.089,0.391,0.519,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+16.0,16.0,15.0,1,0,0,1,Passive Average,Tinggi,0.885,0.192,0.308,0.501,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+7.0,9.0,12.0,4,0,1,0,Low Engagement,Tinggi,0.954,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+9.0,9.0,9.0,1,8,1,1,Struggling but Diligent,Rendah,0.834,0.587,0.303,0.11,3,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Absensi
+9.0,11.0,11.0,3,2,1,1,Struggling but Diligent,Tinggi,0.951,0.203,0.312,0.485,0,Sudah Optimal,-,-
+14.0,14.0,13.0,1,2,0,0,Passive Average,Sedang,0.834,0.422,0.423,0.155,5,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar,Kurangi Alkohol Weekend
+5.0,11.0,12.0,1,0,1,0,Low Engagement,Rendah,0.875,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+8.0,11.0,11.0,2,0,1,0,Low Engagement,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+6.0,7.0,12.0,2,0,1,0,Low Engagement,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+10.0,11.0,11.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+7.0,6.0,12.0,1,0,1,0,Low Engagement,Rendah,0.87,0.485,0.303,0.211,3,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+8.0,9.0,10.0,1,0,0,0,Low Engagement,Sedang,0.827,0.305,0.518,0.177,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+6.0,5.0,12.0,1,0,0,0,Low Engagement,Sedang,0.827,0.305,0.518,0.177,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+12.0,13.0,14.0,1,6,0,1,Passive Average,Sedang,0.795,0.422,0.423,0.155,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar
+10.0,10.0,10.0,3,8,1,1,Struggling but Diligent,Rendah,0.862,0.587,0.303,0.11,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+5.0,11.0,12.0,1,0,1,0,Low Engagement,Rendah,0.879,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+11.0,11.0,12.0,1,0,1,0,Low Engagement,Rendah,0.879,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+11.0,8.0,8.0,2,2,0,1,Struggling but Diligent,Rendah,0.914,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+16.0,12.0,13.0,1,8,0,0,Passive Average,Rendah,0.803,0.587,0.303,0.11,6,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar,Kurangi Alkohol Weekend
+9.0,8.0,10.0,1,6,1,1,Struggling but Diligent,Rendah,0.817,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Tambah Jam Belajar,-
+17.0,15.0,15.0,1,2,0,0,Passive Average,Rendah,0.869,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+10.0,12.0,12.0,2,4,1,0,Low Engagement,Sedang,0.807,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+7.0,6.0,12.0,1,0,0,1,Struggling but Diligent,Sedang,0.872,0.115,0.585,0.3,3,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Tingkatkan Dukungan Keluarga
+5.0,9.0,7.0,2,6,1,0,Low Engagement,Rendah,0.848,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+7.0,11.0,12.0,1,0,0,1,Struggling but Diligent,Sedang,0.848,0.115,0.585,0.3,4,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+10.0,10.0,10.0,1,2,0,0,Low Engagement,Rendah,0.846,0.359,0.301,0.34,4,Kurangi Alkohol Weekend,Tambah Jam Belajar,Ikut Aktivitas Positif
+5.0,8.0,7.0,2,0,0,1,Struggling but Diligent,Sedang,0.857,0.249,0.534,0.217,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+12.0,11.0,12.0,1,16,1,1,Struggling but Diligent,Rendah,0.768,0.817,0.183,0.0,2,Kurangi Absensi,Tambah Jam Belajar,-
+10.0,10.0,10.0,2,4,0,0,Low Engagement,Sedang,0.851,0.422,0.423,0.155,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+14.0,15.0,16.0,2,0,0,0,Passive Average,Tinggi,0.909,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+6.0,7.0,12.0,2,0,1,0,Low Engagement,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+14.0,14.0,14.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+6.0,5.0,12.0,1,0,1,1,Struggling but Diligent,Sedang,0.849,0.115,0.585,0.3,3,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+13.0,15.0,16.0,2,2,1,1,High Performer,Rendah,0.916,0.359,0.301,0.34,0,Sudah Optimal,-,-
+13.0,11.0,10.0,2,0,1,1,Struggling but Diligent,Tinggi,0.9,0.115,0.285,0.6,1,Kurangi Alkohol Weekend,-,-
+8.0,7.0,12.0,2,0,0,1,Struggling but Diligent,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+10.0,11.0,9.0,2,4,1,1,Struggling but Diligent,Rendah,0.905,0.359,0.301,0.34,0,Sudah Optimal,-,-
+10.0,9.0,9.0,2,4,0,1,Struggling but Diligent,Sedang,0.81,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+13.0,13.0,11.0,2,2,0,1,Passive Average,Rendah,0.874,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+6.0,5.0,6.0,2,4,0,1,Struggling but Diligent,Rendah,0.865,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+10.0,8.0,9.0,1,10,1,1,Struggling but Diligent,Rendah,0.783,0.587,0.303,0.11,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+10.0,10.0,11.0,2,4,1,1,Struggling but Diligent,Rendah,0.905,0.359,0.301,0.34,0,Sudah Optimal,-,-
+9.0,8.0,8.0,2,10,1,1,Struggling but Diligent,Rendah,0.828,0.587,0.303,0.11,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+12.0,13.0,12.0,2,2,0,1,Passive Average,Rendah,0.908,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+16.0,17.0,17.0,2,0,1,1,High Performer,Tinggi,0.889,0.115,0.285,0.6,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+9.0,9.0,8.0,2,56,1,1,Struggling but Diligent,Rendah,0.295,0.671,0.2,0.13,3,Kurangi Absensi,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+12.0,13.0,12.0,2,14,1,0,Low Engagement,Sedang,0.797,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+12.0,12.0,11.0,2,12,1,1,Struggling but Diligent,Rendah,0.808,0.671,0.2,0.13,3,Kurangi Absensi,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+11.0,12.0,11.0,1,2,1,1,Struggling but Diligent,Rendah,0.877,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+15.0,15.0,15.0,2,0,0,1,Passive Average,Tinggi,0.913,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+8.0,7.0,9.0,2,6,1,0,Low Engagement,Rendah,0.865,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+8.0,9.0,10.0,2,4,0,0,Low Engagement,Rendah,0.839,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+11.0,12.0,13.0,2,10,0,0,Passive Average,Rendah,0.843,0.359,0.301,0.34,3,Kurangi Absensi,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+8.0,8.0,9.0,2,0,0,1,Struggling but Diligent,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+7.0,8.0,8.0,2,12,0,1,Struggling but Diligent,Rendah,0.747,0.671,0.2,0.13,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+8.0,9.0,10.0,1,8,1,1,Struggling but Diligent,Rendah,0.797,0.587,0.303,0.11,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+13.0,14.0,14.0,1,0,0,0,Passive Average,Sedang,0.878,0.305,0.518,0.177,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+14.0,15.0,15.0,2,0,0,1,Passive Average,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+17.0,15.0,16.0,1,4,0,0,Passive Average,Rendah,0.861,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+9.0,9.0,10.0,1,8,1,1,Struggling but Diligent,Rendah,0.784,0.587,0.303,0.11,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar
+18.0,18.0,18.0,1,24,1,0,High Performer,Rendah,0.66,0.663,0.107,0.231,5,Kurangi Absensi,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+9.0,9.0,10.0,2,0,1,0,Low Engagement,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+16.0,16.0,16.0,2,2,1,1,High Performer,Rendah,0.853,0.359,0.301,0.34,1,Kurangi Alkohol Weekend,-,-
+8.0,10.0,10.0,2,6,1,1,Struggling but Diligent,Rendah,0.872,0.359,0.301,0.34,1,Kurangi Alkohol Weekend,-,-
+9.0,9.0,10.0,2,4,1,0,Low Engagement,Rendah,0.877,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+7.0,6.0,6.0,1,18,1,0,Low Engagement,Rendah,0.739,0.663,0.107,0.231,3,Kurangi Absensi,Tambah Jam Belajar,Ikut Aktivitas Positif
+10.0,10.0,11.0,4,6,1,1,Struggling but Diligent,Tinggi,0.924,0.203,0.312,0.485,0,Sudah Optimal,-,-
+10.0,9.0,9.0,3,28,1,0,Low Engagement,Rendah,0.611,0.671,0.2,0.13,4,Kurangi Absensi,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+7.0,7.0,7.0,2,5,1,0,Low Engagement,Sedang,0.873,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+11.0,12.0,13.0,2,10,0,1,Passive Average,Rendah,0.849,0.359,0.301,0.34,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+9.0,9.0,10.0,1,6,1,0,Low Engagement,Rendah,0.828,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Tambah Jam Belajar,Ikut Aktivitas Positif
+7.0,7.0,7.0,3,6,1,1,Struggling but Diligent,Tinggi,0.913,0.203,0.312,0.485,0,Sudah Optimal,-,-
+8.0,8.0,8.0,4,10,1,1,Struggling but Diligent,Tinggi,0.868,0.203,0.312,0.485,1,Kurangi Absensi,-,-
+12.0,12.0,13.0,2,13,1,0,Low Engagement,Rendah,0.737,0.671,0.2,0.13,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+12.0,13.0,14.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+6.0,7.0,8.0,2,15,1,1,Struggling but Diligent,Rendah,0.766,0.671,0.2,0.13,3,Kurangi Alkohol Weekend,Kurangi Absensi,Kurangi Alkohol Hari Kerja
+8.0,10.0,10.0,1,12,1,0,Low Engagement,Rendah,0.801,0.817,0.183,0.0,3,Tambah Jam Belajar,Kurangi Absensi,Ikut Aktivitas Positif
+14.0,15.0,15.0,2,2,0,0,Passive Average,Rendah,0.885,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+6.0,6.0,4.0,2,22,0,0,Low Engagement,Rendah,0.685,0.671,0.2,0.13,5,Kurangi Alkohol Weekend,Kurangi Absensi,Kurangi Alkohol Hari Kerja
+6.0,6.0,8.0,2,13,1,0,Low Engagement,Rendah,0.782,0.671,0.2,0.13,4,Kurangi Alkohol Weekend,Kurangi Absensi,Kurangi Alkohol Hari Kerja
+7.0,7.0,8.0,1,3,1,0,Low Engagement,Rendah,0.843,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Tambah Jam Belajar,Ikut Aktivitas Positif
+9.0,10.0,10.0,3,4,1,1,Struggling but Diligent,Tinggi,0.934,0.203,0.312,0.485,0,Sudah Optimal,-,-
+6.0,6.0,6.0,2,2,1,1,Struggling but Diligent,Rendah,0.91,0.359,0.301,0.34,0,Sudah Optimal,-,-
+6.0,5.0,12.0,3,0,1,1,Struggling but Diligent,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+16.0,16.0,17.0,2,2,0,0,Passive Average,Rendah,0.904,0.359,0.301,0.34,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+12.0,13.0,13.0,2,0,1,0,High Performer,Sedang,0.781,0.0,1.0,0.0,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+13.0,13.0,14.0,3,0,1,1,High Performer,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+9.0,8.0,7.0,2,16,0,1,Struggling but Diligent,Sedang,0.782,0.438,0.453,0.109,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+16.0,15.0,15.0,2,10,0,1,Passive Average,Rendah,0.836,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Kurangi Absensi,Tingkatkan Dukungan Keluarga
+12.0,11.0,12.0,2,2,1,0,Low Engagement,Rendah,0.886,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+10.0,8.0,9.0,2,14,1,1,Struggling but Diligent,Rendah,0.731,0.671,0.2,0.13,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+12.0,10.0,12.0,3,10,0,1,Struggling but Diligent,Tinggi,0.861,0.203,0.312,0.485,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+13.0,13.0,14.0,2,14,0,1,Passive Average,Sedang,0.802,0.438,0.453,0.109,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+11.0,11.0,11.0,2,4,1,1,Struggling but Diligent,Rendah,0.905,0.359,0.301,0.34,0,Sudah Optimal,-,-
+11.0,9.0,9.0,2,14,1,1,Struggling but Diligent,Sedang,0.795,0.438,0.453,0.109,2,Kurangi Absensi,Kurangi Alkohol Weekend,-
+14.0,13.0,13.0,2,2,1,1,High Performer,Sedang,0.866,0.422,0.423,0.155,2,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,-
+9.0,7.0,6.0,2,18,1,0,Low Engagement,Sedang,0.755,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+11.0,9.0,10.0,3,10,0,1,Struggling but Diligent,Tinggi,0.85,0.203,0.312,0.485,3,Kurangi Alkohol Weekend,Kurangi Absensi,Tingkatkan Dukungan Keluarga
+14.0,13.0,13.0,2,4,0,1,Passive Average,Sedang,0.771,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+13.0,12.0,12.0,1,20,0,0,Passive Average,Rendah,0.72,0.663,0.107,0.231,4,Kurangi Absensi,Tambah Jam Belajar,Ikut Aktivitas Positif
+13.0,11.0,11.0,2,2,0,1,Passive Average,Rendah,0.914,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+7.0,7.0,12.0,2,0,0,0,Low Engagement,Sedang,0.828,0.249,0.534,0.217,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+12.0,12.0,12.0,2,14,0,1,Passive Average,Sedang,0.783,0.438,0.453,0.109,3,Kurangi Alkohol Weekend,Kurangi Absensi,Tingkatkan Dukungan Keluarga
+10.0,11.0,12.0,2,2,1,0,Low Engagement,Sedang,0.877,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+6.0,11.0,12.0,1,0,0,1,Struggling but Diligent,Tinggi,0.885,0.192,0.308,0.501,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+13.0,12.0,12.0,1,0,0,1,Passive Average,Sedang,0.881,0.115,0.585,0.3,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+7.0,11.0,12.0,3,0,1,0,Low Engagement,Tinggi,0.939,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+18.0,18.0,18.0,1,6,0,0,Passive Average,Rendah,0.853,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+12.0,12.0,13.0,1,4,0,0,Passive Average,Rendah,0.865,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+6.0,8.0,8.0,1,16,0,0,Low Engagement,Rendah,0.682,0.817,0.183,0.0,6,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+3.0,5.0,5.0,2,8,1,0,Low Engagement,Rendah,0.849,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Kurangi Absensi,Ikut Aktivitas Positif
+13.0,15.0,15.0,1,0,0,0,Passive Average,Sedang,0.843,0.305,0.518,0.177,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+6.0,8.0,8.0,1,0,0,0,Low Engagement,Sedang,0.843,0.305,0.518,0.177,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+7.0,10.0,10.0,2,6,1,0,Low Engagement,Rendah,0.865,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+6.0,9.0,8.0,1,4,0,0,Low Engagement,Sedang,0.815,0.422,0.423,0.155,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+8.0,9.0,8.0,1,0,0,1,Struggling but Diligent,Sedang,0.87,0.115,0.585,0.3,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+8.0,12.0,12.0,1,0,0,0,Low Engagement,Sedang,0.843,0.305,0.518,0.177,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+7.0,9.0,8.0,1,2,1,1,Struggling but Diligent,Rendah,0.877,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+14.0,12.0,13.0,4,6,1,1,High Performer,Tinggi,0.924,0.203,0.312,0.485,0,Sudah Optimal,-,-
+11.0,11.0,11.0,2,12,1,0,Low Engagement,Sedang,0.823,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+15.0,14.0,14.0,2,8,0,1,Passive Average,Rendah,0.865,0.359,0.301,0.34,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+10.0,9.0,12.0,4,0,0,1,Struggling but Diligent,Tinggi,0.982,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+17.0,18.0,18.0,2,21,1,0,High Performer,Sedang,0.712,0.438,0.453,0.109,3,Kurangi Absensi,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+8.0,8.0,8.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+13.0,12.0,12.0,3,1,0,1,Passive Average,Tinggi,0.953,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+10.0,9.0,9.0,3,4,0,1,Struggling but Diligent,Tinggi,0.932,0.203,0.312,0.485,1,Tingkatkan Dukungan Keluarga,-,-
+9.0,10.0,12.0,3,0,1,1,Struggling but Diligent,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+17.0,17.0,17.0,2,13,1,1,High Performer,Rendah,0.771,0.671,0.2,0.13,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+9.0,9.0,10.0,2,2,0,1,Struggling but Diligent,Sedang,0.845,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+12.0,10.0,11.0,2,8,0,1,Struggling but Diligent,Rendah,0.856,0.587,0.303,0.11,3,Kurangi Alkohol Hari Kerja,Kurangi Absensi,Tingkatkan Dukungan Keluarga
+10.0,9.0,10.0,2,10,1,1,Struggling but Diligent,Rendah,0.836,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Kurangi Absensi,-
+6.0,11.0,12.0,2,0,1,0,Low Engagement,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+9.0,9.0,9.0,2,15,1,1,Struggling but Diligent,Rendah,0.761,0.671,0.2,0.13,3,Kurangi Alkohol Hari Kerja,Kurangi Absensi,Kurangi Alkohol Weekend
+15.0,14.0,14.0,4,4,1,1,High Performer,Tinggi,0.916,0.203,0.312,0.485,1,Kurangi Alkohol Weekend,-,-
+11.0,11.0,11.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+15.0,14.0,14.0,2,2,1,1,High Performer,Sedang,0.898,0.422,0.423,0.155,1,Kurangi Alkohol Hari Kerja,-,-
+10.0,10.0,10.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+12.0,12.0,12.0,2,6,1,0,Low Engagement,Sedang,0.856,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+10.0,9.0,9.0,2,75,0,0,Low Engagement,Sedang,0.209,0.438,0.453,0.109,3,Kurangi Absensi,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+9.0,9.0,9.0,1,22,0,1,Struggling but Diligent,Rendah,0.685,0.663,0.107,0.231,4,Kurangi Alkohol Weekend,Kurangi Absensi,Tambah Jam Belajar
+9.0,8.0,8.0,2,15,1,1,Struggling but Diligent,Sedang,0.794,0.438,0.453,0.109,1,Kurangi Absensi,-,-
+10.0,11.0,10.0,1,8,0,1,Struggling but Diligent,Rendah,0.841,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Absensi,Tingkatkan Dukungan Keluarga
+8.0,8.0,8.0,1,30,0,1,Struggling but Diligent,Rendah,0.587,0.663,0.107,0.231,5,Kurangi Absensi,Kurangi Alkohol Weekend,Tambah Jam Belajar
+11.0,9.0,10.0,1,19,0,0,Low Engagement,Rendah,0.696,0.663,0.107,0.231,6,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+12.0,12.0,12.0,4,1,1,1,High Performer,Tinggi,0.987,0.115,0.285,0.6,0,Sudah Optimal,-,-
+8.0,9.0,10.0,2,4,0,1,Struggling but Diligent,Rendah,0.903,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+10.0,9.0,11.0,2,4,1,0,Low Engagement,Rendah,0.89,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+12.0,10.0,11.0,2,2,0,0,Low Engagement,Rendah,0.899,0.359,0.301,0.34,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+18.0,18.0,19.0,3,5,1,0,High Performer,Tinggi,0.905,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+13.0,12.0,12.0,3,6,1,0,High Performer,Tinggi,0.902,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+15.0,14.0,14.0,3,6,0,1,Passive Average,Tinggi,0.89,0.203,0.312,0.485,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+15.0,13.0,15.0,2,9,1,1,High Performer,Rendah,0.86,0.359,0.301,0.34,1,Kurangi Absensi,-,-
+12.0,11.0,11.0,2,11,1,1,Struggling but Diligent,Rendah,0.813,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Kurangi Absensi,-
+15.0,15.0,15.0,3,0,1,0,High Performer,Tinggi,0.931,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+12.0,12.0,13.0,2,12,0,0,Passive Average,Sedang,0.822,0.438,0.453,0.109,3,Kurangi Absensi,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+18.0,18.0,18.0,4,6,1,0,High Performer,Tinggi,0.911,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+14.0,13.0,14.0,3,8,1,1,High Performer,Tinggi,0.89,0.203,0.312,0.485,1,Kurangi Absensi,-,-
+14.0,12.0,11.0,1,4,1,0,Low Engagement,Rendah,0.852,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+10.0,9.0,12.0,2,0,1,1,Struggling but Diligent,Tinggi,0.889,0.115,0.285,0.6,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+10.0,8.0,8.0,2,10,1,0,Low Engagement,Rendah,0.84,0.359,0.301,0.34,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+14.0,13.0,14.0,4,0,1,0,High Performer,Tinggi,0.954,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+16.0,15.0,16.0,1,5,1,0,High Performer,Sedang,0.848,0.422,0.423,0.155,3,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+12.0,10.0,11.0,2,14,1,0,Low Engagement,Sedang,0.801,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+11.0,11.0,10.0,1,0,0,0,Low Engagement,Sedang,0.866,0.305,0.518,0.177,4,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+15.0,12.0,14.0,3,0,1,0,High Performer,Tinggi,0.939,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+17.0,17.0,18.0,4,0,1,1,High Performer,Tinggi,0.966,0.115,0.285,0.6,0,Sudah Optimal,-,-
+15.0,14.0,13.0,2,20,1,1,High Performer,Sedang,0.736,0.438,0.453,0.109,1,Kurangi Absensi,-,-
+14.0,12.0,12.0,2,8,1,1,High Performer,Rendah,0.871,0.359,0.301,0.34,1,Kurangi Absensi,-,-
+17.0,18.0,18.0,1,0,0,1,Passive Average,Tinggi,0.885,0.192,0.308,0.501,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+8.0,9.0,8.0,1,38,1,0,Low Engagement,Rendah,0.515,0.663,0.107,0.231,3,Kurangi Absensi,Tambah Jam Belajar,Ikut Aktivitas Positif
+15.0,12.0,12.0,2,0,0,1,Passive Average,Tinggi,0.913,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+12.0,10.0,10.0,2,18,1,1,Struggling but Diligent,Sedang,0.75,0.438,0.453,0.109,2,Kurangi Absensi,Kurangi Alkohol Weekend,-
+9.0,9.0,12.0,2,0,0,1,Struggling but Diligent,Tinggi,0.901,0.089,0.391,0.519,2,Kurangi Alkohol Hari Kerja,Tingkatkan Dukungan Keluarga,-
+14.0,12.0,13.0,2,20,1,0,High Performer,Sedang,0.732,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+13.0,11.0,11.0,2,3,0,0,Passive Average,Sedang,0.884,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+13.0,10.0,11.0,2,22,1,0,Low Engagement,Sedang,0.705,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+15.0,13.0,13.0,3,14,0,0,Passive Average,Sedang,0.812,0.438,0.453,0.109,3,Kurangi Absensi,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+13.0,11.0,11.0,3,40,0,0,Low Engagement,Sedang,0.502,0.438,0.453,0.109,3,Kurangi Absensi,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+8.0,8.0,12.0,2,0,1,1,Struggling but Diligent,Tinggi,0.915,0.115,0.285,0.6,0,Sudah Optimal,-,-
+9.0,10.0,9.0,3,9,1,1,Struggling but Diligent,Tinggi,0.878,0.203,0.312,0.485,1,Kurangi Absensi,-,-
+11.0,11.0,10.0,3,0,1,1,Struggling but Diligent,Sedang,0.863,0.0,1.0,0.0,2,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,-
+11.0,11.0,11.0,2,2,1,0,Low Engagement,Sedang,0.854,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+13.0,13.0,13.0,2,23,1,0,High Performer,Sedang,0.694,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+11.0,9.0,9.0,2,12,1,0,Low Engagement,Sedang,0.823,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+11.0,11.0,11.0,3,3,1,1,Struggling but Diligent,Sedang,0.918,0.422,0.423,0.155,1,Kurangi Alkohol Hari Kerja,-,-
+12.0,14.0,15.0,3,1,1,0,High Performer,Tinggi,0.899,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+16.0,15.0,15.0,3,0,0,0,Passive Average,Tinggi,0.899,0.089,0.391,0.519,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+9.0,12.0,11.0,3,3,0,1,Struggling but Diligent,Sedang,0.916,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Tingkatkan Dukungan Keluarga,-
+14.0,15.0,16.0,1,3,0,1,Passive Average,Sedang,0.808,0.422,0.423,0.155,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar
+11.0,10.0,10.0,1,8,1,0,Low Engagement,Rendah,0.739,0.587,0.303,0.11,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+10.0,9.0,9.0,3,7,1,1,Struggling but Diligent,Tinggi,0.882,0.203,0.312,0.485,2,Kurangi Alkohol Weekend,Kurangi Absensi,-
+14.0,14.0,14.0,3,4,1,0,High Performer,Tinggi,0.913,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+9.0,8.0,8.0,4,2,1,1,Struggling but Diligent,Sedang,0.889,0.422,0.423,0.155,2,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,-
+12.0,14.0,14.0,3,7,1,0,High Performer,Tinggi,0.892,0.203,0.312,0.485,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+7.0,11.0,12.0,2,0,0,1,Struggling but Diligent,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+8.0,8.0,12.0,2,0,0,1,Struggling but Diligent,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+10.0,9.0,12.0,4,0,0,1,Struggling but Diligent,Tinggi,0.982,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+16.0,15.0,15.0,3,16,0,0,Passive Average,Sedang,0.777,0.438,0.453,0.109,4,Kurangi Absensi,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+14.0,13.0,13.0,3,12,0,0,Passive Average,Sedang,0.831,0.438,0.453,0.109,3,Kurangi Absensi,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+7.0,8.0,12.0,2,0,1,0,Low Engagement,Tinggi,0.882,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+16.0,15.0,17.0,4,7,1,0,High Performer,Tinggi,0.9,0.203,0.312,0.485,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+9.0,10.0,10.0,2,4,1,0,Low Engagement,Sedang,0.868,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+11.0,12.0,11.0,3,4,0,1,Struggling but Diligent,Tinggi,0.906,0.203,0.312,0.485,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+10.0,10.0,12.0,2,0,1,1,Struggling but Diligent,Tinggi,0.903,0.115,0.285,0.6,1,Kurangi Alkohol Hari Kerja,-,-
+16.0,15.0,15.0,2,11,0,1,Passive Average,Rendah,0.826,0.359,0.301,0.34,3,Kurangi Absensi,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+9.0,8.0,12.0,2,0,1,0,Low Engagement,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+11.0,10.0,10.0,3,4,1,0,Low Engagement,Tinggi,0.913,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+13.0,13.0,14.0,3,7,0,0,Passive Average,Rendah,0.863,0.587,0.303,0.11,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+16.0,15.0,16.0,3,9,0,0,Passive Average,Tinggi,0.865,0.203,0.312,0.485,3,Kurangi Absensi,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+10.0,10.0,9.0,3,0,1,0,Low Engagement,Tinggi,0.9,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+13.0,15.0,15.0,3,0,1,1,High Performer,Tinggi,0.924,0.115,0.285,0.6,1,Kurangi Alkohol Weekend,-,-
+11.0,13.0,13.0,1,10,1,0,Low Engagement,Rendah,0.727,0.587,0.303,0.11,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+8.0,7.0,8.0,2,8,0,0,Low Engagement,Rendah,0.82,0.587,0.303,0.11,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+13.0,13.0,13.0,2,2,1,0,High Performer,Sedang,0.877,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+8.0,7.0,8.0,1,7,0,0,Low Engagement,Rendah,0.827,0.587,0.303,0.11,6,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+8.0,8.0,8.0,1,4,1,0,Low Engagement,Sedang,0.827,0.422,0.423,0.155,4,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar,Kurangi Alkohol Weekend
+13.0,11.0,11.0,2,4,1,1,Struggling but Diligent,Rendah,0.885,0.359,0.301,0.34,1,Kurangi Alkohol Weekend,-,-
+10.0,9.0,9.0,2,0,1,0,Low Engagement,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+12.0,13.0,13.0,2,4,1,1,High Performer,Rendah,0.899,0.359,0.301,0.34,0,Sudah Optimal,-,-
+12.0,12.0,11.0,2,2,0,0,Passive Average,Rendah,0.899,0.359,0.301,0.34,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+10.0,10.0,10.0,1,4,0,0,Low Engagement,Rendah,0.861,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+18.0,16.0,16.0,3,0,0,0,Passive Average,Tinggi,0.937,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+13.0,13.0,13.0,2,0,0,0,Passive Average,Sedang,0.872,0.249,0.534,0.217,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+13.0,12.0,12.0,2,2,0,1,Passive Average,Sedang,0.883,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+11.0,11.0,10.0,2,0,1,0,Low Engagement,Tinggi,0.891,0.115,0.285,0.6,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+16.0,15.0,15.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+12.0,11.0,12.0,2,0,0,0,Passive Average,Tinggi,0.903,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+10.0,10.0,10.0,2,4,1,0,Low Engagement,Sedang,0.852,0.422,0.423,0.155,3,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+13.0,13.0,13.0,3,0,0,0,Passive Average,Tinggi,0.914,0.089,0.391,0.519,3,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+7.0,6.0,12.0,1,0,1,0,Low Engagement,Rendah,0.875,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+11.0,10.0,10.0,1,0,1,0,Low Engagement,Rendah,0.875,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+14.0,12.0,11.0,2,10,1,0,Low Engagement,Rendah,0.787,0.587,0.303,0.11,3,Kurangi Alkohol Hari Kerja,Kurangi Absensi,Ikut Aktivitas Positif
+7.0,7.0,9.0,2,4,0,1,Struggling but Diligent,Rendah,0.903,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+14.0,12.0,12.0,1,3,1,1,High Performer,Sedang,0.855,0.422,0.423,0.155,3,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+13.0,11.0,11.0,3,8,0,1,Struggling but Diligent,Tinggi,0.889,0.203,0.312,0.485,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+6.0,5.0,5.0,1,14,0,1,Struggling but Diligent,Rendah,0.778,0.817,0.183,0.0,4,Kurangi Absensi,Tambah Jam Belajar,Kurangi Alkohol Weekend
+19.0,18.0,19.0,3,0,0,0,Passive Average,Tinggi,0.937,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+8.0,8.0,10.0,3,2,0,0,Low Engagement,Tinggi,0.924,0.203,0.312,0.485,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+15.0,14.0,15.0,3,4,1,0,High Performer,Tinggi,0.92,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+8.0,9.0,10.0,2,4,0,1,Struggling but Diligent,Sedang,0.837,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+15.0,15.0,15.0,2,0,0,0,Passive Average,Tinggi,0.903,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+10.0,10.0,10.0,2,17,1,1,Struggling but Diligent,Rendah,0.754,0.671,0.2,0.13,3,Kurangi Absensi,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+15.0,14.0,14.0,2,4,0,1,Passive Average,Rendah,0.865,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+7.0,6.0,7.0,1,5,0,1,Struggling but Diligent,Rendah,0.852,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+11.0,11.0,10.0,2,2,0,1,Struggling but Diligent,Rendah,0.914,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+6.0,5.0,12.0,1,0,0,0,Low Engagement,Sedang,0.864,0.305,0.518,0.177,4,Tambah Jam Belajar,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+6.0,5.0,5.0,1,14,0,0,Low Engagement,Rendah,0.735,0.817,0.183,0.0,6,Kurangi Alkohol Hari Kerja,Kurangi Absensi,Tambah Jam Belajar
+10.0,9.0,10.0,3,2,0,0,Low Engagement,Tinggi,0.906,0.203,0.312,0.485,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+6.0,5.0,6.0,1,7,1,1,Struggling but Diligent,Rendah,0.841,0.587,0.303,0.11,3,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Absensi
+7.0,5.0,12.0,3,0,0,1,Struggling but Diligent,Tinggi,0.945,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+7.0,9.0,8.0,2,0,1,0,Low Engagement,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+6.0,5.0,12.0,2,0,0,1,Struggling but Diligent,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+9.0,9.0,9.0,2,11,1,0,Low Engagement,Rendah,0.752,0.587,0.303,0.11,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+14.0,16.0,16.0,1,3,0,0,Passive Average,Sedang,0.819,0.422,0.423,0.155,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+10.0,8.0,7.0,1,3,0,0,Low Engagement,Sedang,0.83,0.422,0.423,0.155,5,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar,Kurangi Alkohol Weekend
+11.0,12.0,10.0,1,0,0,0,Low Engagement,Sedang,0.827,0.305,0.518,0.177,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+8.0,9.0,9.0,1,5,0,0,Low Engagement,Sedang,0.821,0.422,0.423,0.155,5,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar,Kurangi Alkohol Weekend
+11.0,11.0,11.0,2,4,0,0,Low Engagement,Rendah,0.894,0.359,0.301,0.34,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+9.0,11.0,11.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+12.0,13.0,12.0,2,6,0,0,Passive Average,Sedang,0.855,0.422,0.423,0.155,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+14.0,14.0,14.0,3,0,1,1,High Performer,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+11.0,13.0,13.0,2,0,1,0,High Performer,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+12.0,12.0,13.0,2,6,1,1,High Performer,Rendah,0.884,0.359,0.301,0.34,0,Sudah Optimal,-,-
+13.0,12.0,13.0,2,0,0,0,Passive Average,Tinggi,0.909,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+10.0,13.0,13.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+15.0,16.0,17.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+12.0,12.0,13.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+14.0,14.0,14.0,2,2,1,0,High Performer,Rendah,0.9,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+10.0,12.0,13.0,3,0,1,1,High Performer,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+12.0,13.0,12.0,1,0,1,1,Struggling but Diligent,Sedang,0.871,0.115,0.585,0.3,2,Tambah Jam Belajar,Kurangi Alkohol Weekend,-
+12.0,12.0,13.0,2,0,1,0,High Performer,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+14.0,14.0,15.0,3,0,1,0,High Performer,Tinggi,0.939,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+17.0,17.0,17.0,1,6,1,0,High Performer,Rendah,0.85,0.359,0.301,0.34,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+13.0,13.0,14.0,3,10,1,1,High Performer,Tinggi,0.862,0.203,0.312,0.485,1,Kurangi Absensi,-,-
+13.0,14.0,14.0,2,2,1,1,High Performer,Rendah,0.916,0.359,0.301,0.34,0,Sudah Optimal,-,-
+8.0,8.0,7.0,1,2,1,1,Struggling but Diligent,Sedang,0.844,0.422,0.423,0.155,3,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+12.0,12.0,12.0,1,6,0,1,Passive Average,Rendah,0.846,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+12.0,13.0,14.0,2,0,0,0,Passive Average,Tinggi,0.909,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+11.0,12.0,12.0,1,0,1,0,Low Engagement,Rendah,0.879,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+12.0,13.0,14.0,2,0,0,1,Passive Average,Tinggi,0.898,0.089,0.391,0.519,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+10.0,10.0,10.0,2,2,1,1,Struggling but Diligent,Sedang,0.866,0.422,0.423,0.155,2,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,-
+10.0,11.0,10.0,3,2,1,1,Struggling but Diligent,Tinggi,0.951,0.203,0.312,0.485,0,Sudah Optimal,-,-
+10.0,11.0,12.0,1,6,1,0,Low Engagement,Rendah,0.841,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+11.0,12.0,12.0,1,8,1,0,Low Engagement,Rendah,0.836,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Absensi,Ikut Aktivitas Positif
+11.0,11.0,11.0,1,0,0,0,Low Engagement,Sedang,0.843,0.305,0.518,0.177,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+12.0,12.0,13.0,2,2,1,1,High Performer,Rendah,0.916,0.359,0.301,0.34,0,Sudah Optimal,-,-
+12.0,11.0,12.0,2,4,1,1,Struggling but Diligent,Sedang,0.772,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+10.0,11.0,11.0,2,0,1,0,Low Engagement,Sedang,0.845,0.0,1.0,0.0,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+15.0,15.0,15.0,2,2,1,1,High Performer,Rendah,0.916,0.359,0.301,0.34,0,Sudah Optimal,-,-
+13.0,14.0,15.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+13.0,12.0,12.0,2,0,0,1,Passive Average,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+12.0,12.0,12.0,1,4,1,0,Low Engagement,Rendah,0.866,0.359,0.301,0.34,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+11.0,11.0,11.0,1,4,1,1,Struggling but Diligent,Rendah,0.873,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+14.0,14.0,14.0,3,0,1,1,High Performer,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+13.0,13.0,13.0,3,4,1,1,High Performer,Tinggi,0.934,0.203,0.312,0.485,0,Sudah Optimal,-,-
+11.0,12.0,12.0,3,2,1,1,High Performer,Tinggi,0.951,0.203,0.312,0.485,0,Sudah Optimal,-,-
+14.0,13.0,12.0,1,8,1,1,High Performer,Rendah,0.845,0.359,0.301,0.34,2,Tambah Jam Belajar,Kurangi Absensi,-
+11.0,11.0,10.0,2,16,1,1,Struggling but Diligent,Sedang,0.779,0.438,0.453,0.109,1,Kurangi Absensi,-,-
+10.0,11.0,11.0,1,8,1,0,Low Engagement,Rendah,0.808,0.587,0.303,0.11,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+14.0,15.0,15.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+9.0,10.0,10.0,1,0,1,0,Low Engagement,Rendah,0.879,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+10.0,11.0,11.0,2,14,0,1,Struggling but Diligent,Rendah,0.794,0.671,0.2,0.13,3,Kurangi Absensi,Kurangi Alkohol Hari Kerja,Tingkatkan Dukungan Keluarga
+10.0,11.0,11.0,2,4,1,1,Struggling but Diligent,Rendah,0.905,0.359,0.301,0.34,0,Sudah Optimal,-,-
+13.0,12.0,13.0,2,6,1,0,High Performer,Rendah,0.848,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+17.0,17.0,17.0,4,2,0,1,Passive Average,Tinggi,0.969,0.203,0.312,0.485,1,Tingkatkan Dukungan Keluarga,-,-
+11.0,12.0,13.0,2,4,1,0,Low Engagement,Sedang,0.88,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+13.0,12.0,12.0,2,2,1,1,High Performer,Rendah,0.916,0.359,0.301,0.34,0,Sudah Optimal,-,-
+14.0,13.0,13.0,2,0,1,0,High Performer,Tinggi,0.882,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+16.0,14.0,16.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+10.0,9.0,9.0,1,4,0,0,Low Engagement,Sedang,0.814,0.422,0.423,0.155,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+13.0,12.0,12.0,1,0,1,0,Low Engagement,Rendah,0.857,0.485,0.303,0.211,4,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+13.0,12.0,13.0,1,0,0,0,Passive Average,Sedang,0.805,0.305,0.518,0.177,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+12.0,13.0,12.0,2,2,0,1,Passive Average,Rendah,0.914,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+15.0,14.0,15.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+15.0,15.0,16.0,2,8,1,1,High Performer,Rendah,0.871,0.359,0.301,0.34,1,Kurangi Absensi,-,-
+14.0,13.0,14.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+16.0,15.0,16.0,2,2,1,0,High Performer,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+17.0,16.0,16.0,2,0,1,1,High Performer,Tinggi,0.889,0.115,0.285,0.6,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+10.0,10.0,16.0,1,0,1,1,Struggling but Diligent,Sedang,0.773,0.115,0.585,0.3,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+13.0,13.0,10.0,2,0,0,1,Passive Average,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+14.0,13.0,13.0,3,0,1,1,High Performer,Sedang,0.887,0.0,1.0,0.0,2,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,-
+13.0,12.0,12.0,2,0,0,1,Passive Average,Sedang,0.87,0.249,0.534,0.217,3,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Tingkatkan Dukungan Keluarga
+16.0,15.0,16.0,2,2,1,1,High Performer,Rendah,0.91,0.359,0.301,0.34,0,Sudah Optimal,-,-
+11.0,12.0,12.0,4,0,1,1,High Performer,Sedang,0.794,0.0,1.0,0.0,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+10.0,9.0,10.0,4,0,1,0,Low Engagement,Tinggi,0.943,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+11.0,10.0,11.0,2,0,1,0,Low Engagement,Tinggi,0.891,0.115,0.285,0.6,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+15.0,15.0,15.0,4,6,1,0,High Performer,Sedang,0.878,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+13.0,11.0,11.0,4,2,1,0,High Performer,Tinggi,0.947,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+11.0,9.0,10.0,4,0,0,0,Low Engagement,Tinggi,0.951,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+13.0,11.0,11.0,2,2,1,0,Low Engagement,Sedang,0.86,0.422,0.423,0.155,3,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+13.0,13.0,14.0,1,0,0,1,Passive Average,Sedang,0.872,0.115,0.585,0.3,3,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Tingkatkan Dukungan Keluarga
+11.0,11.0,11.0,2,4,1,1,Struggling but Diligent,Sedang,0.858,0.422,0.423,0.155,2,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,-
+11.0,11.0,11.0,2,0,1,1,Struggling but Diligent,Tinggi,0.889,0.115,0.285,0.6,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+12.0,11.0,11.0,4,0,0,1,Struggling but Diligent,Tinggi,0.982,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+13.0,13.0,13.0,4,1,0,0,Passive Average,Tinggi,0.918,0.089,0.391,0.519,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+9.0,9.0,10.0,1,0,1,1,Struggling but Diligent,Tinggi,0.886,0.192,0.308,0.501,1,Tambah Jam Belajar,-,-
+12.0,11.0,11.0,2,14,1,0,Low Engagement,Sedang,0.797,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+11.0,11.0,12.0,1,0,1,1,Struggling but Diligent,Sedang,0.871,0.115,0.585,0.3,2,Tambah Jam Belajar,Kurangi Alkohol Weekend,-
+10.0,9.0,9.0,3,2,0,0,Low Engagement,Tinggi,0.924,0.203,0.312,0.485,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+12.0,11.0,11.0,2,4,1,0,Low Engagement,Rendah,0.895,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+13.0,12.0,13.0,2,2,0,1,Passive Average,Rendah,0.894,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+13.0,12.0,12.0,2,2,1,1,High Performer,Sedang,0.884,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+12.0,11.0,12.0,2,4,0,0,Passive Average,Sedang,0.867,0.422,0.423,0.155,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+13.0,11.0,11.0,2,6,1,0,Low Engagement,Rendah,0.876,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+15.0,15.0,15.0,3,4,1,1,High Performer,Tinggi,0.907,0.203,0.312,0.485,1,Kurangi Alkohol Weekend,-,-
+12.0,10.0,11.0,2,6,0,1,Struggling but Diligent,Rendah,0.888,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+9.0,9.0,10.0,2,6,1,0,Low Engagement,Sedang,0.806,0.422,0.423,0.155,3,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+9.0,11.0,11.0,3,2,1,0,Low Engagement,Tinggi,0.907,0.203,0.312,0.485,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+14.0,13.0,13.0,1,6,0,1,Passive Average,Rendah,0.846,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+12.0,13.0,12.0,2,0,1,0,High Performer,Tinggi,0.882,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+13.0,14.0,14.0,2,2,1,1,High Performer,Rendah,0.916,0.359,0.301,0.34,0,Sudah Optimal,-,-
+11.0,12.0,12.0,4,2,1,1,High Performer,Tinggi,0.974,0.203,0.312,0.485,0,Sudah Optimal,-,-
+13.0,13.0,13.0,4,4,1,1,High Performer,Tinggi,0.949,0.203,0.312,0.485,0,Sudah Optimal,-,-
+9.0,11.0,11.0,1,6,1,1,Struggling but Diligent,Rendah,0.86,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+13.0,12.0,12.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+12.0,13.0,13.0,1,4,0,1,Passive Average,Rendah,0.868,0.359,0.301,0.34,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+12.0,13.0,13.0,3,2,1,0,High Performer,Tinggi,0.933,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+9.0,9.0,8.0,1,12,1,1,Struggling but Diligent,Rendah,0.716,0.817,0.183,0.0,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+16.0,16.0,16.0,3,0,1,1,High Performer,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+12.0,13.0,12.0,1,2,1,1,Struggling but Diligent,Rendah,0.881,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+11.0,10.0,10.0,2,16,1,0,Low Engagement,Sedang,0.778,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+16.0,16.0,16.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+10.0,10.0,10.0,4,10,0,0,Low Engagement,Tinggi,0.864,0.203,0.312,0.485,3,Kurangi Absensi,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+10.0,10.0,10.0,4,4,1,0,Low Engagement,Tinggi,0.931,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+13.0,14.0,14.0,3,4,1,1,High Performer,Tinggi,0.934,0.203,0.312,0.485,0,Sudah Optimal,-,-
+12.0,10.0,11.0,4,8,1,1,Struggling but Diligent,Rendah,0.812,0.587,0.303,0.11,3,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Kurangi Absensi
+15.0,15.0,14.0,3,2,1,1,High Performer,Tinggi,0.951,0.203,0.312,0.485,0,Sudah Optimal,-,-
+13.0,14.0,14.0,1,4,0,1,Passive Average,Rendah,0.872,0.359,0.301,0.34,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+11.0,11.0,11.0,3,4,1,1,Struggling but Diligent,Tinggi,0.934,0.203,0.312,0.485,0,Sudah Optimal,-,-
+8.0,10.0,10.0,2,12,0,1,Struggling but Diligent,Sedang,0.827,0.438,0.453,0.109,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+18.0,17.0,18.0,1,10,0,0,Passive Average,Rendah,0.822,0.359,0.301,0.34,4,Tambah Jam Belajar,Kurangi Absensi,Ikut Aktivitas Positif
+10.0,9.0,10.0,2,4,0,1,Struggling but Diligent,Rendah,0.903,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+16.0,14.0,14.0,2,6,1,1,High Performer,Rendah,0.884,0.359,0.301,0.34,0,Sudah Optimal,-,-
+16.0,15.0,16.0,2,4,1,1,High Performer,Rendah,0.905,0.359,0.301,0.34,0,Sudah Optimal,-,-
+14.0,14.0,15.0,1,6,0,1,Passive Average,Rendah,0.859,0.359,0.301,0.34,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+12.0,11.0,11.0,2,14,1,1,Struggling but Diligent,Sedang,0.783,0.438,0.453,0.109,2,Kurangi Alkohol Weekend,Kurangi Absensi,-
+14.0,13.0,14.0,1,2,0,0,Passive Average,Rendah,0.869,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+14.0,14.0,14.0,2,0,0,0,Passive Average,Tinggi,0.903,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+14.0,13.0,13.0,4,6,1,1,High Performer,Tinggi,0.916,0.203,0.312,0.485,0,Sudah Optimal,-,-
+14.0,12.0,13.0,2,2,1,1,High Performer,Rendah,0.91,0.359,0.301,0.34,0,Sudah Optimal,-,-
+12.0,13.0,13.0,1,4,1,1,High Performer,Rendah,0.844,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Tambah Jam Belajar,-
+12.0,11.0,11.0,2,0,0,0,Low Engagement,Tinggi,0.909,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+9.0,9.0,9.0,1,2,0,0,Low Engagement,Sedang,0.841,0.422,0.423,0.155,4,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar,Ikut Aktivitas Positif
+10.0,11.0,11.0,2,0,0,1,Struggling but Diligent,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+9.0,10.0,11.0,2,0,1,0,Low Engagement,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+14.0,14.0,15.0,1,8,0,1,Passive Average,Rendah,0.797,0.587,0.303,0.11,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+13.0,12.0,13.0,3,4,1,0,High Performer,Sedang,0.9,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+10.0,11.0,12.0,3,0,1,0,Low Engagement,Tinggi,0.916,0.115,0.285,0.6,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+10.0,9.0,8.0,2,10,1,1,Struggling but Diligent,Rendah,0.836,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Kurangi Absensi,-
+11.0,10.0,11.0,1,8,1,0,Low Engagement,Rendah,0.836,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Absensi,Ikut Aktivitas Positif
+11.0,12.0,13.0,1,6,1,1,Struggling but Diligent,Rendah,0.857,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+13.0,12.0,12.0,1,2,1,0,Low Engagement,Rendah,0.86,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+15.0,13.0,14.0,1,12,0,0,Passive Average,Rendah,0.783,0.817,0.183,0.0,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Absensi
+9.0,9.0,11.0,1,4,0,0,Low Engagement,Rendah,0.865,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+13.0,11.0,11.0,1,12,0,0,Low Engagement,Rendah,0.803,0.817,0.183,0.0,4,Tambah Jam Belajar,Kurangi Absensi,Ikut Aktivitas Positif
+12.0,11.0,11.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+13.0,14.0,15.0,3,4,1,1,High Performer,Tinggi,0.934,0.203,0.312,0.485,0,Sudah Optimal,-,-
+10.0,9.0,10.0,2,2,0,0,Low Engagement,Sedang,0.859,0.422,0.423,0.155,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+14.0,13.0,13.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+11.0,11.0,12.0,1,2,0,1,Struggling but Diligent,Sedang,0.791,0.422,0.423,0.155,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+12.0,11.0,11.0,3,10,1,1,Struggling but Diligent,Rendah,0.774,0.587,0.303,0.11,2,Kurangi Alkohol Hari Kerja,Kurangi Absensi,-
+12.0,11.0,11.0,1,8,1,1,Struggling but Diligent,Rendah,0.842,0.359,0.301,0.34,2,Tambah Jam Belajar,Kurangi Absensi,-
+9.0,9.0,10.0,1,4,1,1,Struggling but Diligent,Rendah,0.873,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+10.0,10.0,10.0,2,0,0,0,Low Engagement,Tinggi,0.89,0.089,0.391,0.519,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+13.0,14.0,14.0,1,6,0,1,Passive Average,Rendah,0.859,0.359,0.301,0.34,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+8.0,9.0,9.0,1,2,0,1,Struggling but Diligent,Rendah,0.88,0.359,0.301,0.34,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+9.0,11.0,11.0,4,6,1,0,Low Engagement,Tinggi,0.911,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+9.0,8.0,9.0,2,24,0,0,Low Engagement,Rendah,0.669,0.671,0.2,0.13,5,Kurangi Absensi,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+15.0,13.0,13.0,3,0,1,1,High Performer,Tinggi,0.924,0.115,0.285,0.6,1,Kurangi Alkohol Weekend,-,-
+12.0,11.0,11.0,1,4,1,1,Struggling but Diligent,Sedang,0.86,0.422,0.423,0.155,2,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,-
+13.0,13.0,13.0,3,2,1,1,High Performer,Tinggi,0.951,0.203,0.312,0.485,0,Sudah Optimal,-,-
+10.0,11.0,11.0,1,4,0,0,Low Engagement,Sedang,0.826,0.422,0.423,0.155,5,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar,Kurangi Alkohol Weekend
+9.0,7.0,6.0,1,22,1,0,Low Engagement,Rendah,0.695,0.663,0.107,0.231,3,Kurangi Absensi,Tambah Jam Belajar,Ikut Aktivitas Positif
+12.0,12.0,12.0,2,0,1,0,Low Engagement,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+11.0,10.0,10.0,1,0,1,1,Struggling but Diligent,Tinggi,0.886,0.192,0.308,0.501,1,Tambah Jam Belajar,-,-
+11.0,11.0,11.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+13.0,12.0,13.0,2,6,1,0,High Performer,Rendah,0.881,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+11.0,11.0,11.0,2,6,0,0,Low Engagement,Sedang,0.84,0.422,0.423,0.155,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+9.0,9.0,8.0,1,16,1,0,Low Engagement,Rendah,0.757,0.817,0.183,0.0,4,Kurangi Absensi,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+12.0,11.0,11.0,1,0,0,0,Low Engagement,Sedang,0.827,0.305,0.518,0.177,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+11.0,9.0,12.0,1,0,0,0,Low Engagement,Sedang,0.827,0.305,0.518,0.177,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+9.0,10.0,10.0,1,6,0,1,Struggling but Diligent,Sedang,0.795,0.422,0.423,0.155,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar
+13.0,13.0,13.0,3,2,1,1,High Performer,Sedang,0.905,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+11.0,9.0,11.0,1,6,1,0,Low Engagement,Rendah,0.854,0.359,0.301,0.34,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+13.0,13.0,13.0,1,0,1,0,High Performer,Rendah,0.879,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+7.0,8.0,8.0,2,0,0,1,Struggling but Diligent,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+9.0,8.0,10.0,1,14,0,0,Low Engagement,Rendah,0.754,0.817,0.183,0.0,6,Kurangi Alkohol Hari Kerja,Kurangi Absensi,Tambah Jam Belajar
+11.0,10.0,11.0,1,6,1,1,Struggling but Diligent,Rendah,0.817,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Tambah Jam Belajar,-
+12.0,10.0,11.0,1,4,0,0,Low Engagement,Rendah,0.861,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+10.0,10.0,1.0,2,0,1,0,Low Engagement,Sedang,0.819,0.0,1.0,0.0,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+9.0,8.0,10.0,1,0,0,0,Low Engagement,Sedang,0.813,0.305,0.518,0.177,5,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar
+8.0,8.0,9.0,1,8,0,1,Struggling but Diligent,Rendah,0.833,0.587,0.303,0.11,4,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Absensi
+7.0,6.0,8.0,2,4,1,0,Low Engagement,Rendah,0.86,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+8.0,9.0,10.0,1,2,0,1,Struggling but Diligent,Sedang,0.844,0.422,0.423,0.155,4,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+9.0,8.0,8.0,1,2,0,0,Low Engagement,Rendah,0.846,0.359,0.301,0.34,4,Kurangi Alkohol Weekend,Tambah Jam Belajar,Ikut Aktivitas Positif
+8.0,8.0,8.0,2,0,0,1,Struggling but Diligent,Sedang,0.857,0.249,0.534,0.217,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+8.0,7.0,8.0,1,10,1,1,Struggling but Diligent,Rendah,0.828,0.359,0.301,0.34,2,Tambah Jam Belajar,Kurangi Absensi,-
+9.0,10.0,11.0,2,0,0,0,Low Engagement,Sedang,0.864,0.249,0.534,0.217,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+17.0,17.0,18.0,2,0,0,0,Passive Average,Tinggi,0.909,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+12.0,12.0,13.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+16.0,16.0,17.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+9.0,9.0,10.0,1,4,1,1,Struggling but Diligent,Sedang,0.836,0.422,0.423,0.155,3,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+16.0,17.0,18.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+11.0,9.0,10.0,2,0,1,1,Struggling but Diligent,Tinggi,0.9,0.115,0.285,0.6,1,Kurangi Alkohol Weekend,-,-
+14.0,13.0,13.0,2,0,0,1,Passive Average,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+14.0,14.0,15.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+10.0,11.0,11.0,2,0,0,1,Struggling but Diligent,Sedang,0.823,0.249,0.534,0.217,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+13.0,12.0,14.0,2,0,0,1,Passive Average,Sedang,0.879,0.249,0.534,0.217,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+11.0,9.0,10.0,2,4,0,1,Struggling but Diligent,Rendah,0.865,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+10.0,9.0,11.0,1,8,1,1,Struggling but Diligent,Rendah,0.797,0.587,0.303,0.11,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+11.0,11.0,13.0,2,4,1,1,Struggling but Diligent,Rendah,0.905,0.359,0.301,0.34,0,Sudah Optimal,-,-
+11.0,10.0,11.0,2,4,1,1,Struggling but Diligent,Sedang,0.875,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+11.0,12.0,13.0,2,0,0,1,Passive Average,Tinggi,0.913,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+17.0,18.0,17.0,2,0,1,1,High Performer,Tinggi,0.889,0.115,0.285,0.6,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+14.0,13.0,14.0,2,32,1,1,High Performer,Rendah,0.576,0.671,0.2,0.13,3,Kurangi Absensi,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+14.0,15.0,16.0,2,8,1,0,High Performer,Rendah,0.859,0.359,0.301,0.34,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+11.0,13.0,14.0,2,6,1,1,High Performer,Sedang,0.862,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+10.0,9.0,11.0,1,0,1,1,Struggling but Diligent,Sedang,0.882,0.115,0.585,0.3,1,Tambah Jam Belajar,-,-
+13.0,14.0,16.0,2,0,0,1,Passive Average,Tinggi,0.913,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+12.0,13.0,14.0,2,10,1,0,High Performer,Rendah,0.831,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Kurangi Absensi,Ikut Aktivitas Positif
+9.0,9.0,10.0,2,6,0,0,Low Engagement,Rendah,0.829,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+12.0,12.0,13.0,2,6,0,0,Passive Average,Rendah,0.879,0.359,0.301,0.34,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+12.0,11.0,12.0,2,0,0,1,Passive Average,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+10.0,11.0,12.0,2,16,0,1,Struggling but Diligent,Rendah,0.713,0.671,0.2,0.13,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+11.0,10.0,10.0,1,0,1,1,Struggling but Diligent,Sedang,0.832,0.115,0.585,0.3,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+13.0,12.0,12.0,1,0,0,0,Passive Average,Sedang,0.878,0.305,0.518,0.177,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+14.0,15.0,16.0,2,8,0,1,Passive Average,Rendah,0.869,0.359,0.301,0.34,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+13.0,13.0,14.0,1,4,0,0,Passive Average,Rendah,0.861,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+10.0,11.0,12.0,1,16,1,1,Struggling but Diligent,Rendah,0.72,0.817,0.183,0.0,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Kurangi Absensi
+14.0,15.0,16.0,1,30,1,0,High Performer,Rendah,0.591,0.663,0.107,0.231,5,Kurangi Absensi,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+11.0,10.0,11.0,2,0,1,0,Low Engagement,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+14.0,14.0,15.0,2,2,1,1,High Performer,Rendah,0.853,0.359,0.301,0.34,1,Kurangi Alkohol Weekend,-,-
+11.0,12.0,12.0,2,4,1,1,Struggling but Diligent,Rendah,0.885,0.359,0.301,0.34,1,Kurangi Alkohol Weekend,-,-
+14.0,15.0,15.0,2,0,1,0,High Performer,Tinggi,0.891,0.115,0.285,0.6,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+13.0,13.0,13.0,1,21,1,0,Low Engagement,Rendah,0.706,0.663,0.107,0.231,3,Kurangi Absensi,Tambah Jam Belajar,Ikut Aktivitas Positif
+13.0,13.0,13.0,4,6,1,1,High Performer,Tinggi,0.924,0.203,0.312,0.485,0,Sudah Optimal,-,-
+8.0,9.0,8.0,3,14,1,0,Low Engagement,Rendah,0.767,0.671,0.2,0.13,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+11.0,11.0,12.0,2,2,1,0,Low Engagement,Sedang,0.889,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+14.0,15.0,15.0,2,4,0,1,Passive Average,Rendah,0.903,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+12.0,13.0,13.0,1,2,1,0,Low Engagement,Rendah,0.846,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Tambah Jam Belajar,Ikut Aktivitas Positif
+11.0,12.0,12.0,3,0,1,1,High Performer,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+12.0,12.0,12.0,4,4,1,1,High Performer,Tinggi,0.939,0.203,0.312,0.485,0,Sudah Optimal,-,-
+13.0,12.0,12.0,2,15,1,0,Low Engagement,Rendah,0.719,0.671,0.2,0.13,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+13.0,13.0,13.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+12.0,11.0,11.0,2,10,1,1,Struggling but Diligent,Rendah,0.815,0.587,0.303,0.11,3,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Kurangi Absensi
+12.0,11.0,11.0,1,6,1,0,Low Engagement,Rendah,0.85,0.359,0.301,0.34,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+14.0,16.0,15.0,2,2,0,0,Passive Average,Rendah,0.885,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+11.0,9.0,10.0,2,16,0,0,Low Engagement,Rendah,0.751,0.671,0.2,0.13,5,Kurangi Alkohol Weekend,Kurangi Absensi,Kurangi Alkohol Hari Kerja
+10.0,10.0,10.0,2,10,1,0,Low Engagement,Rendah,0.81,0.587,0.303,0.11,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Kurangi Absensi
+12.0,13.0,13.0,1,4,1,0,Low Engagement,Rendah,0.839,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Tambah Jam Belajar,Ikut Aktivitas Positif
+12.0,12.0,13.0,3,0,1,1,High Performer,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+11.0,10.0,11.0,2,0,1,1,Struggling but Diligent,Tinggi,0.915,0.115,0.285,0.6,0,Sudah Optimal,-,-
+12.0,12.0,12.0,3,12,1,1,High Performer,Sedang,0.842,0.438,0.453,0.109,1,Kurangi Absensi,-,-
+13.0,13.0,14.0,2,0,0,0,Passive Average,Tinggi,0.909,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+10.0,9.0,10.0,2,9,1,0,Low Engagement,Rendah,0.743,0.587,0.303,0.11,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+15.0,16.0,16.0,3,4,1,1,High Performer,Tinggi,0.934,0.203,0.312,0.485,0,Sudah Optimal,-,-
+8.0,8.0,8.0,2,4,0,1,Struggling but Diligent,Rendah,0.903,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+17.0,18.0,17.0,2,2,0,1,Passive Average,Rendah,0.894,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+10.0,11.0,11.0,2,0,1,0,Low Engagement,Tinggi,0.891,0.115,0.285,0.6,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+9.0,10.0,11.0,2,2,1,1,Struggling but Diligent,Sedang,0.805,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+15.0,15.0,16.0,3,0,0,1,Passive Average,Tinggi,0.945,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+14.0,12.0,12.0,2,0,0,1,Passive Average,Tinggi,0.913,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+12.0,13.0,13.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+13.0,13.0,13.0,2,0,1,1,High Performer,Tinggi,0.9,0.115,0.285,0.6,1,Kurangi Alkohol Weekend,-,-
+13.0,13.0,14.0,2,0,1,1,High Performer,Sedang,0.871,0.0,1.0,0.0,2,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,-
+9.0,9.0,9.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+12.0,12.0,12.0,3,0,0,1,Passive Average,Tinggi,0.922,0.089,0.391,0.519,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+16.0,16.0,16.0,2,0,0,1,Passive Average,Sedang,0.784,0.249,0.534,0.217,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+9.0,10.0,10.0,1,4,0,0,Low Engagement,Rendah,0.865,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+14.0,13.0,13.0,2,0,0,1,Passive Average,Tinggi,0.913,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+10.0,10.0,10.0,2,18,1,0,Low Engagement,Sedang,0.755,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+9.0,8.0,10.0,2,16,1,0,Low Engagement,Sedang,0.778,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+8.0,7.0,7.0,1,14,0,0,Low Engagement,Rendah,0.784,0.817,0.183,0.0,4,Kurangi Absensi,Tambah Jam Belajar,Ikut Aktivitas Positif
+7.0,8.0,8.0,1,26,1,1,Struggling but Diligent,Rendah,0.645,0.663,0.107,0.231,3,Kurangi Absensi,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+10.0,8.0,9.0,1,6,1,1,Struggling but Diligent,Rendah,0.857,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+14.0,14.0,15.0,2,4,0,1,Passive Average,Rendah,0.903,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+11.0,10.0,10.0,3,10,1,1,Struggling but Diligent,Tinggi,0.862,0.203,0.312,0.485,1,Kurangi Absensi,-,-
+12.0,11.0,11.0,1,4,0,0,Low Engagement,Rendah,0.861,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+13.0,13.0,13.0,2,2,0,1,Passive Average,Rendah,0.914,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+9.0,9.0,8.0,1,14,1,0,Low Engagement,Rendah,0.784,0.817,0.183,0.0,3,Kurangi Absensi,Tambah Jam Belajar,Ikut Aktivitas Positif
+8.0,7.0,8.0,2,16,0,0,Low Engagement,Rendah,0.727,0.671,0.2,0.13,5,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Kurangi Absensi
+11.0,9.0,10.0,1,8,1,0,Low Engagement,Rendah,0.839,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Absensi,Ikut Aktivitas Positif
+15.0,14.0,15.0,3,4,0,1,Passive Average,Tinggi,0.906,0.203,0.312,0.485,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+15.0,14.0,14.0,2,4,1,1,High Performer,Rendah,0.905,0.359,0.301,0.34,0,Sudah Optimal,-,-
+15.0,15.0,15.0,2,8,0,1,Passive Average,Rendah,0.839,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Kurangi Absensi,Tingkatkan Dukungan Keluarga
+12.0,12.0,12.0,2,0,1,0,Low Engagement,Tinggi,0.882,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+14.0,14.0,15.0,1,7,0,1,Passive Average,Rendah,0.852,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Absensi,Tingkatkan Dukungan Keluarga
+14.0,15.0,15.0,1,4,0,1,Passive Average,Rendah,0.868,0.359,0.301,0.34,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+11.0,11.0,12.0,2,2,1,0,Low Engagement,Rendah,0.868,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+13.0,14.0,15.0,3,2,0,0,Passive Average,Tinggi,0.931,0.203,0.312,0.485,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+11.0,11.0,11.0,3,10,1,0,Low Engagement,Rendah,0.836,0.587,0.303,0.11,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+10.0,9.0,10.0,2,10,0,0,Low Engagement,Rendah,0.843,0.359,0.301,0.34,3,Kurangi Absensi,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+12.0,10.0,11.0,3,10,1,0,Low Engagement,Tinggi,0.859,0.203,0.312,0.485,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+15.0,16.0,16.0,1,7,0,0,Passive Average,Rendah,0.846,0.359,0.301,0.34,4,Tambah Jam Belajar,Kurangi Absensi,Ikut Aktivitas Positif
+11.0,10.0,11.0,2,4,1,0,Low Engagement,Rendah,0.89,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+9.0,12.0,13.0,1,2,0,0,Low Engagement,Rendah,0.873,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+7.0,8.0,5.0,1,12,0,0,Low Engagement,Rendah,0.713,0.817,0.183,0.0,6,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+10.0,9.0,10.0,2,8,1,0,Low Engagement,Rendah,0.849,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Kurangi Absensi,Ikut Aktivitas Positif
+11.0,12.0,11.0,1,0,0,0,Low Engagement,Sedang,0.843,0.305,0.518,0.177,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+7.0,8.0,7.0,1,8,0,0,Low Engagement,Rendah,0.808,0.587,0.303,0.11,6,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+9.0,11.0,10.0,2,4,1,0,Low Engagement,Rendah,0.877,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+7.0,8.0,6.0,1,4,0,0,Low Engagement,Sedang,0.815,0.422,0.423,0.155,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+14.0,13.0,12.0,1,2,0,1,Passive Average,Rendah,0.866,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+12.0,12.0,13.0,1,0,0,0,Passive Average,Sedang,0.843,0.305,0.518,0.177,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+9.0,10.0,10.0,1,0,1,1,Struggling but Diligent,Sedang,0.882,0.115,0.585,0.3,1,Tambah Jam Belajar,-,-
+12.0,12.0,13.0,2,2,1,0,High Performer,Rendah,0.886,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+14.0,15.0,17.0,4,2,1,1,High Performer,Tinggi,0.974,0.203,0.312,0.485,0,Sudah Optimal,-,-
+10.0,10.0,11.0,2,0,1,0,Low Engagement,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+11.0,10.0,11.0,2,4,0,1,Struggling but Diligent,Sedang,0.81,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+11.0,12.0,14.0,3,2,1,1,High Performer,Tinggi,0.919,0.203,0.312,0.485,1,Kurangi Alkohol Weekend,-,-
+11.0,12.0,14.0,3,4,1,0,High Performer,Sedang,0.886,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+11.0,11.0,13.0,2,4,0,0,Passive Average,Rendah,0.894,0.359,0.301,0.34,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+11.0,13.0,14.0,2,4,1,0,High Performer,Rendah,0.895,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+16.0,16.0,16.0,2,2,0,1,Passive Average,Rendah,0.908,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+9.0,10.0,10.0,1,0,0,0,Low Engagement,Sedang,0.878,0.305,0.518,0.177,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+10.0,11.0,12.0,4,2,0,1,Struggling but Diligent,Tinggi,0.969,0.203,0.312,0.485,1,Tingkatkan Dukungan Keluarga,-,-
+10.0,12.0,12.0,2,8,1,1,Struggling but Diligent,Rendah,0.866,0.359,0.301,0.34,1,Kurangi Absensi,-,-
+15.0,15.0,15.0,2,2,1,0,High Performer,Rendah,0.886,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+10.0,10.0,11.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+10.0,11.0,12.0,3,2,0,1,Struggling but Diligent,Tinggi,0.948,0.203,0.312,0.485,1,Tingkatkan Dukungan Keluarga,-,-
+15.0,12.0,13.0,3,2,0,1,Passive Average,Tinggi,0.948,0.203,0.312,0.485,1,Tingkatkan Dukungan Keluarga,-,-
+11.0,12.0,13.0,3,0,1,1,High Performer,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+8.0,8.0,9.0,1,8,0,0,Low Engagement,Rendah,0.819,0.587,0.303,0.11,6,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+15.0,16.0,16.0,2,6,1,1,High Performer,Sedang,0.827,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+11.0,11.0,14.0,2,0,0,1,Passive Average,Sedang,0.85,0.249,0.534,0.217,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+10.0,11.0,12.0,2,8,0,1,Struggling but Diligent,Rendah,0.856,0.587,0.303,0.11,3,Kurangi Alkohol Hari Kerja,Kurangi Absensi,Tingkatkan Dukungan Keluarga
+10.0,12.0,14.0,2,4,1,1,Struggling but Diligent,Rendah,0.885,0.359,0.301,0.34,1,Kurangi Alkohol Weekend,-,-
+8.0,9.0,10.0,2,12,1,0,Low Engagement,Sedang,0.819,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+11.0,12.0,12.0,2,16,1,1,Struggling but Diligent,Rendah,0.751,0.671,0.2,0.13,3,Kurangi Alkohol Hari Kerja,Kurangi Absensi,Kurangi Alkohol Weekend
+16.0,16.0,16.0,4,10,1,1,High Performer,Tinggi,0.857,0.203,0.312,0.485,2,Kurangi Alkohol Weekend,Kurangi Absensi,-
+13.0,13.0,13.0,2,2,1,0,High Performer,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+16.0,17.0,18.0,2,2,1,1,High Performer,Sedang,0.898,0.422,0.423,0.155,1,Kurangi Alkohol Hari Kerja,-,-
+14.0,14.0,15.0,2,8,1,0,High Performer,Rendah,0.859,0.359,0.301,0.34,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+15.0,16.0,16.0,2,6,1,0,High Performer,Rendah,0.881,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+12.0,12.0,12.0,2,6,1,0,Low Engagement,Sedang,0.856,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+12.0,9.0,10.0,2,15,0,0,Low Engagement,Sedang,0.789,0.438,0.453,0.109,3,Kurangi Absensi,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+11.0,12.0,12.0,1,6,0,1,Passive Average,Rendah,0.832,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga
+14.0,12.0,13.0,2,2,1,1,High Performer,Rendah,0.916,0.359,0.301,0.34,0,Sudah Optimal,-,-
+13.0,15.0,15.0,3,8,1,0,High Performer,Tinggi,0.881,0.203,0.312,0.485,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+9.0,8.0,10.0,2,0,1,0,Low Engagement,Tinggi,0.83,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+10.0,10.0,10.0,1,0,0,1,Struggling but Diligent,Sedang,0.881,0.115,0.585,0.3,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+10.0,10.0,11.0,1,10,0,0,Low Engagement,Rendah,0.793,0.587,0.303,0.11,6,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+11.0,11.0,10.0,1,22,0,1,Struggling but Diligent,Rendah,0.678,0.663,0.107,0.231,5,Kurangi Alkohol Weekend,Kurangi Absensi,Tambah Jam Belajar
+13.0,13.0,13.0,1,18,0,0,Passive Average,Rendah,0.707,0.663,0.107,0.231,6,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+17.0,17.0,18.0,4,2,1,1,High Performer,Tinggi,0.974,0.203,0.312,0.485,0,Sudah Optimal,-,-
+12.0,13.0,13.0,2,0,0,1,Passive Average,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+12.0,12.0,14.0,2,12,1,0,High Performer,Sedang,0.819,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+12.0,13.0,14.0,2,10,0,1,Passive Average,Rendah,0.849,0.359,0.301,0.34,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+12.0,12.0,12.0,2,0,0,0,Passive Average,Tinggi,0.903,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+18.0,18.0,18.0,3,0,1,0,High Performer,Tinggi,0.931,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+13.0,13.0,14.0,3,0,1,0,High Performer,Tinggi,0.939,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+14.0,15.0,15.0,3,0,0,1,Passive Average,Tinggi,0.922,0.089,0.391,0.519,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+17.0,17.0,17.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+15.0,16.0,16.0,2,2,1,1,High Performer,Rendah,0.875,0.359,0.301,0.34,1,Kurangi Alkohol Weekend,-,-
+17.0,18.0,18.0,3,0,1,0,High Performer,Tinggi,0.931,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+18.0,19.0,19.0,4,0,1,0,High Performer,Tinggi,0.954,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+14.0,15.0,15.0,3,0,1,1,High Performer,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+14.0,15.0,15.0,1,0,1,0,High Performer,Rendah,0.865,0.485,0.303,0.211,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+14.0,13.0,13.0,2,2,1,1,High Performer,Sedang,0.884,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+13.0,14.0,14.0,2,0,1,0,High Performer,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+16.0,17.0,17.0,4,0,1,0,High Performer,Tinggi,0.954,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+18.0,18.0,17.0,1,0,1,0,High Performer,Rendah,0.867,0.485,0.303,0.211,3,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+14.0,15.0,15.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+12.0,13.0,13.0,1,0,0,0,Passive Average,Sedang,0.866,0.305,0.518,0.177,4,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+7.0,7.0,8.0,3,0,1,1,Struggling but Diligent,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+16.0,16.0,16.0,3,0,1,0,High Performer,Tinggi,0.939,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+18.0,18.0,18.0,4,0,1,1,High Performer,Tinggi,0.966,0.115,0.285,0.6,0,Sudah Optimal,-,-
+9.0,10.0,11.0,3,0,0,1,Struggling but Diligent,Tinggi,0.956,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+14.0,15.0,15.0,1,0,0,1,Passive Average,Tinggi,0.885,0.192,0.308,0.501,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+10.0,10.0,11.0,2,0,0,1,Struggling but Diligent,Tinggi,0.913,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+10.0,10.0,11.0,2,2,1,0,Low Engagement,Rendah,0.9,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+12.0,12.0,15.0,2,2,1,1,High Performer,Rendah,0.91,0.359,0.301,0.34,0,Sudah Optimal,-,-
+11.0,12.0,14.0,2,2,0,1,Passive Average,Rendah,0.914,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+15.0,16.0,17.0,1,2,0,1,Passive Average,Rendah,0.88,0.359,0.301,0.34,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+14.0,15.0,17.0,3,2,1,1,High Performer,Tinggi,0.951,0.203,0.312,0.485,0,Sudah Optimal,-,-
+12.0,12.0,15.0,1,8,1,0,High Performer,Rendah,0.815,0.359,0.301,0.34,4,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Absensi
+15.0,15.0,17.0,3,2,1,1,High Performer,Sedang,0.859,0.422,0.423,0.155,2,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,-
+11.0,12.0,14.0,2,8,1,0,High Performer,Rendah,0.863,0.359,0.301,0.34,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+11.0,10.0,10.0,2,9,1,1,Struggling but Diligent,Rendah,0.86,0.359,0.301,0.34,1,Kurangi Absensi,-,-
+12.0,11.0,13.0,2,0,1,0,Low Engagement,Tinggi,0.859,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+11.0,12.0,14.0,1,4,1,1,Struggling but Diligent,Rendah,0.873,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+14.0,15.0,17.0,1,2,0,1,Passive Average,Rendah,0.876,0.359,0.301,0.34,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+15.0,14.0,17.0,2,14,1,0,High Performer,Sedang,0.797,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+12.0,12.0,13.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+11.0,12.0,14.0,2,2,0,1,Passive Average,Sedang,0.896,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Tingkatkan Dukungan Keluarga,-
+8.0,9.0,11.0,1,2,1,0,Low Engagement,Sedang,0.823,0.422,0.423,0.155,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+10.0,10.0,11.0,3,12,0,1,Struggling but Diligent,Rendah,0.777,0.671,0.2,0.13,4,Kurangi Alkohol Hari Kerja,Kurangi Absensi,Kurangi Alkohol Weekend
+8.0,8.0,9.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+10.0,10.0,10.0,1,2,1,1,Struggling but Diligent,Sedang,0.844,0.422,0.423,0.155,3,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+14.0,13.0,13.0,2,4,1,0,High Performer,Rendah,0.895,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+11.0,11.0,10.0,3,0,1,1,Struggling but Diligent,Tinggi,0.928,0.115,0.285,0.6,1,Kurangi Alkohol Hari Kerja,-,-
+17.0,18.0,17.0,3,0,1,0,High Performer,Tinggi,0.9,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+14.0,14.0,15.0,3,0,0,0,Passive Average,Tinggi,0.899,0.089,0.391,0.519,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+14.0,14.0,14.0,3,0,0,1,Passive Average,Tinggi,0.945,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+13.0,14.0,13.0,3,0,0,1,Passive Average,Tinggi,0.926,0.089,0.391,0.519,2,Kurangi Alkohol Hari Kerja,Tingkatkan Dukungan Keluarga,-
+17.0,18.0,17.0,1,0,0,1,Passive Average,Sedang,0.817,0.115,0.585,0.3,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar
+11.0,10.0,10.0,1,2,1,0,Low Engagement,Sedang,0.765,0.422,0.423,0.155,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+13.0,12.0,13.0,3,0,1,1,High Performer,Tinggi,0.924,0.115,0.285,0.6,1,Kurangi Alkohol Weekend,-,-
+15.0,14.0,15.0,3,4,1,0,High Performer,Tinggi,0.913,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+11.0,12.0,11.0,1,2,1,1,Struggling but Diligent,Sedang,0.827,0.422,0.423,0.155,3,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+11.0,11.0,12.0,4,0,1,1,High Performer,Sedang,0.894,0.0,1.0,0.0,2,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,-
+11.0,10.0,10.0,1,0,1,0,Low Engagement,Rendah,0.867,0.485,0.303,0.211,3,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+10.0,9.0,10.0,2,2,0,1,Struggling but Diligent,Rendah,0.914,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+15.0,15.0,15.0,3,0,1,0,High Performer,Tinggi,0.939,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+15.0,14.0,15.0,1,6,0,0,Passive Average,Rendah,0.85,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+10.0,11.0,12.0,2,8,0,1,Struggling but Diligent,Rendah,0.869,0.359,0.301,0.34,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+10.0,9.0,12.0,2,0,0,1,Struggling but Diligent,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+14.0,13.0,14.0,4,6,0,1,Passive Average,Tinggi,0.922,0.203,0.312,0.485,1,Tingkatkan Dukungan Keluarga,-,-
+11.0,13.0,14.0,3,8,0,0,Passive Average,Tinggi,0.863,0.203,0.312,0.485,4,Kurangi Alkohol Weekend,Kurangi Absensi,Ikut Aktivitas Positif
+12.0,13.0,15.0,2,0,1,0,High Performer,Tinggi,0.882,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+14.0,14.0,15.0,4,4,1,0,High Performer,Tinggi,0.931,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+14.0,14.0,16.0,2,0,1,0,High Performer,Tinggi,0.882,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+12.0,12.0,13.0,2,0,1,1,High Performer,Tinggi,0.903,0.115,0.285,0.6,1,Kurangi Alkohol Hari Kerja,-,-
+16.0,16.0,17.0,2,6,0,1,Passive Average,Rendah,0.871,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+10.0,12.0,14.0,2,18,1,0,Low Engagement,Sedang,0.752,0.438,0.453,0.109,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+11.0,12.0,14.0,3,0,1,0,High Performer,Tinggi,0.931,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+14.0,16.0,17.0,3,4,0,0,Passive Average,Sedang,0.885,0.422,0.423,0.155,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+15.0,14.0,17.0,3,4,0,0,Passive Average,Tinggi,0.912,0.203,0.312,0.485,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+14.0,13.0,14.0,3,0,1,0,High Performer,Tinggi,0.9,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+11.0,12.0,13.0,3,0,1,1,High Performer,Tinggi,0.924,0.115,0.285,0.6,1,Kurangi Alkohol Weekend,-,-
+12.0,15.0,15.0,2,10,1,1,High Performer,Rendah,0.837,0.587,0.303,0.11,2,Kurangi Alkohol Hari Kerja,Kurangi Absensi,-
+12.0,16.0,16.0,2,4,1,1,High Performer,Sedang,0.858,0.422,0.423,0.155,2,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,-
+10.0,11.0,11.0,1,16,0,0,Low Engagement,Rendah,0.726,0.817,0.183,0.0,6,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+10.0,13.0,13.0,1,6,1,0,Low Engagement,Rendah,0.854,0.359,0.301,0.34,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+9.0,12.0,12.0,3,0,0,1,Struggling but Diligent,Tinggi,0.956,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+9.0,11.0,12.0,2,11,1,1,Struggling but Diligent,Rendah,0.826,0.359,0.301,0.34,2,Kurangi Absensi,Kurangi Alkohol Weekend,-
+13.0,14.0,15.0,2,9,0,1,Passive Average,Rendah,0.83,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Kurangi Absensi,Tingkatkan Dukungan Keluarga
+13.0,17.0,17.0,2,0,1,1,High Performer,Tinggi,0.9,0.115,0.285,0.6,1,Kurangi Alkohol Weekend,-,-
+12.0,15.0,15.0,3,2,1,0,High Performer,Tinggi,0.926,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+14.0,17.0,17.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+9.0,10.0,10.0,2,21,1,1,Struggling but Diligent,Rendah,0.666,0.671,0.2,0.13,2,Kurangi Alkohol Hari Kerja,Kurangi Absensi,-
+11.0,15.0,15.0,3,8,0,0,Passive Average,Tinggi,0.863,0.203,0.312,0.485,4,Kurangi Alkohol Weekend,Kurangi Absensi,Ikut Aktivitas Positif
+9.0,10.0,11.0,1,5,1,0,Low Engagement,Sedang,0.788,0.422,0.423,0.155,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+16.0,18.0,18.0,2,10,1,0,High Performer,Rendah,0.84,0.359,0.301,0.34,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+14.0,17.0,17.0,3,5,1,0,High Performer,Tinggi,0.905,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+13.0,14.0,14.0,1,13,0,0,Passive Average,Rendah,0.725,0.817,0.183,0.0,6,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+7.0,11.0,11.0,1,10,0,0,Low Engagement,Rendah,0.799,0.359,0.301,0.34,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Absensi
+14.0,17.0,17.0,2,10,1,0,High Performer,Rendah,0.831,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Kurangi Absensi,Ikut Aktivitas Positif
+8.0,10.0,10.0,1,5,0,0,Low Engagement,Rendah,0.859,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+10.0,13.0,13.0,2,4,1,1,Struggling but Diligent,Rendah,0.899,0.359,0.301,0.34,0,Sudah Optimal,-,-
+10.0,11.0,11.0,1,11,1,0,Low Engagement,Rendah,0.803,0.359,0.301,0.34,4,Tambah Jam Belajar,Kurangi Absensi,Kurangi Alkohol Weekend
+12.0,12.0,12.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+10.0,10.0,10.0,1,6,1,0,Low Engagement,Rendah,0.854,0.359,0.301,0.34,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+10.0,10.0,11.0,1,4,1,0,Low Engagement,Sedang,0.845,0.422,0.423,0.155,4,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+16.0,17.0,17.0,2,0,0,0,Passive Average,Tinggi,0.903,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+6.0,8.0,9.0,1,0,0,0,Low Engagement,Sedang,0.878,0.305,0.518,0.177,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+10.0,11.0,11.0,2,5,1,0,Low Engagement,Rendah,0.871,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+10.0,11.0,11.0,3,0,0,0,Low Engagement,Tinggi,0.937,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+10.0,10.0,10.0,2,0,0,0,Low Engagement,Tinggi,0.903,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+6.0,6.0,7.0,1,0,1,0,Low Engagement,Rendah,0.867,0.485,0.303,0.211,3,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+13.0,14.0,14.0,1,0,0,0,Passive Average,Sedang,0.813,0.305,0.518,0.177,5,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar
+10.0,9.0,11.0,4,4,0,1,Struggling but Diligent,Tinggi,0.946,0.203,0.312,0.485,1,Tingkatkan Dukungan Keluarga,-,-
+10.0,10.0,10.0,2,0,1,0,Low Engagement,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+6.0,7.0,8.0,1,4,1,0,Low Engagement,Rendah,0.862,0.359,0.301,0.34,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+12.0,11.0,12.0,1,0,1,1,Struggling but Diligent,Sedang,0.882,0.115,0.585,0.3,1,Tambah Jam Belajar,-,-
+10.0,11.0,12.0,1,2,1,0,Low Engagement,Rendah,0.86,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+14.0,16.0,16.0,1,0,0,0,Passive Average,Sedang,0.878,0.305,0.518,0.177,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+7.0,11.0,12.0,2,0,1,1,Struggling but Diligent,Sedang,0.81,0.0,1.0,0.0,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+8.0,9.0,9.0,2,4,0,0,Low Engagement,Sedang,0.851,0.422,0.423,0.155,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+12.0,13.0,14.0,2,0,1,1,High Performer,Tinggi,0.915,0.115,0.285,0.6,0,Sudah Optimal,-,-
+7.0,9.0,8.0,2,7,1,1,Struggling but Diligent,Rendah,0.875,0.359,0.301,0.34,1,Kurangi Absensi,-,-
+9.0,10.0,11.0,2,4,0,0,Low Engagement,Rendah,0.889,0.359,0.301,0.34,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+7.0,9.0,9.0,2,8,1,1,Struggling but Diligent,Rendah,0.832,0.587,0.303,0.11,3,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Kurangi Absensi
+11.0,11.0,11.0,2,0,1,1,Struggling but Diligent,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+8.0,10.0,9.0,1,8,0,1,Struggling but Diligent,Rendah,0.741,0.587,0.303,0.11,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+16.0,16.0,17.0,3,6,0,1,Passive Average,Tinggi,0.911,0.203,0.312,0.485,1,Tingkatkan Dukungan Keluarga,-,-
+11.0,13.0,13.0,1,3,0,0,Passive Average,Rendah,0.87,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+15.0,15.0,15.0,2,2,1,0,High Performer,Rendah,0.9,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+10.0,11.0,11.0,2,0,0,0,Low Engagement,Tinggi,0.909,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+9.0,10.0,11.0,2,4,1,0,Low Engagement,Rendah,0.895,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+10.0,8.0,8.0,3,0,1,0,Low Engagement,Tinggi,0.931,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+9.0,8.0,8.0,3,3,1,0,Low Engagement,Tinggi,0.92,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+9.0,10.0,9.0,2,0,1,0,Low Engagement,Tinggi,0.859,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+13.0,14.0,15.0,2,0,1,0,High Performer,Tinggi,0.898,0.115,0.285,0.6,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+10.0,11.0,11.0,1,4,1,1,Struggling but Diligent,Sedang,0.761,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+13.0,10.0,13.0,4,0,1,0,High Performer,Tinggi,0.954,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+10.0,9.0,10.0,3,2,1,0,Low Engagement,Tinggi,0.933,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+11.0,10.0,11.0,2,1,1,1,Struggling but Diligent,Tinggi,0.919,0.115,0.285,0.6,0,Sudah Optimal,-,-
+13.0,12.0,14.0,1,0,0,1,Passive Average,Sedang,0.818,0.115,0.585,0.3,4,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar,Kurangi Alkohol Weekend
+13.0,14.0,14.0,2,0,1,0,High Performer,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+14.0,11.0,12.0,3,2,1,0,High Performer,Sedang,0.911,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+11.0,11.0,11.0,1,6,0,1,Struggling but Diligent,Sedang,0.809,0.422,0.423,0.155,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+9.0,8.0,8.0,2,9,1,1,Struggling but Diligent,Rendah,0.838,0.587,0.303,0.11,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+10.0,9.0,11.0,1,0,1,0,Low Engagement,Rendah,0.865,0.485,0.303,0.211,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+14.0,13.0,14.0,2,1,1,1,High Performer,Tinggi,0.919,0.115,0.285,0.6,0,Sudah Optimal,-,-
+13.0,12.0,13.0,1,1,0,0,Passive Average,Sedang,0.872,0.305,0.518,0.177,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+13.0,12.0,13.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+13.0,12.0,12.0,2,4,1,0,High Performer,Rendah,0.895,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+12.0,11.0,12.0,2,2,1,1,Struggling but Diligent,Sedang,0.884,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+14.0,14.0,16.0,1,0,1,1,High Performer,Tinggi,0.886,0.192,0.308,0.501,1,Tambah Jam Belajar,-,-
+10.0,8.0,10.0,1,4,1,1,Struggling but Diligent,Sedang,0.85,0.422,0.423,0.155,3,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+10.0,11.0,11.0,1,2,1,1,Struggling but Diligent,Sedang,0.812,0.422,0.423,0.155,3,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar
+12.0,13.0,14.0,3,0,1,1,High Performer,Tinggi,0.959,0.115,0.285,0.6,0,Sudah Optimal,-,-
+10.0,8.0,8.0,1,2,1,0,Low Engagement,Rendah,0.874,0.359,0.301,0.34,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+12.0,10.0,11.0,1,11,1,1,Struggling but Diligent,Rendah,0.789,0.587,0.303,0.11,4,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Absensi
+7.0,7.0,8.0,2,0,1,0,Low Engagement,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+9.0,9.0,10.0,1,4,1,1,Struggling but Diligent,Rendah,0.873,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+9.0,9.0,10.0,1,0,0,0,Low Engagement,Sedang,0.878,0.305,0.518,0.177,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+9.0,10.0,11.0,1,2,1,1,Struggling but Diligent,Rendah,0.881,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+9.0,10.0,9.0,1,0,1,0,Low Engagement,Rendah,0.865,0.485,0.303,0.211,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+9.0,10.0,11.0,2,1,1,0,Low Engagement,Tinggi,0.903,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+7.0,7.0,8.0,1,6,1,0,Low Engagement,Rendah,0.85,0.359,0.301,0.34,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+11.0,10.0,11.0,2,0,1,0,Low Engagement,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+9.0,10.0,10.0,1,1,1,1,Struggling but Diligent,Sedang,0.854,0.115,0.585,0.3,2,Kurangi Alkohol Weekend,Tambah Jam Belajar,-
+7.0,9.0,10.0,3,6,1,0,Low Engagement,Tinggi,0.902,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+7.0,9.0,9.0,3,6,0,1,Struggling but Diligent,Tinggi,0.911,0.203,0.312,0.485,1,Tingkatkan Dukungan Keluarga,-,-
+8.0,9.0,10.0,1,0,0,1,Struggling but Diligent,Sedang,0.831,0.115,0.585,0.3,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+9.0,11.0,10.0,1,4,0,0,Low Engagement,Rendah,0.865,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+7.0,8.0,9.0,2,12,1,0,Low Engagement,Rendah,0.774,0.671,0.2,0.13,3,Kurangi Alkohol Hari Kerja,Kurangi Absensi,Ikut Aktivitas Positif
+8.0,10.0,10.0,2,2,0,0,Low Engagement,Rendah,0.904,0.359,0.301,0.34,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+9.0,9.0,10.0,1,5,0,1,Struggling but Diligent,Sedang,0.8,0.422,0.423,0.155,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar
+8.0,9.0,9.0,2,0,0,1,Struggling but Diligent,Tinggi,0.898,0.089,0.391,0.519,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+14.0,13.0,13.0,1,0,0,1,Passive Average,Tinggi,0.885,0.192,0.308,0.501,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+14.0,14.0,14.0,1,2,1,1,High Performer,Sedang,0.868,0.422,0.423,0.155,2,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,-
+10.0,11.0,10.0,4,0,1,1,Struggling but Diligent,Sedang,0.869,0.0,1.0,0.0,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+14.0,13.0,14.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+17.0,16.0,16.0,1,0,1,1,High Performer,Sedang,0.882,0.115,0.585,0.3,1,Tambah Jam Belajar,-,-
+6.0,7.0,7.0,1,12,1,1,Struggling but Diligent,Rendah,0.716,0.817,0.183,0.0,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+14.0,12.0,13.0,1,8,0,1,Passive Average,Rendah,0.804,0.359,0.301,0.34,4,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Absensi
+10.0,8.0,9.0,4,2,1,0,Low Engagement,Sedang,0.839,0.422,0.423,0.155,3,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+14.0,14.0,14.0,4,0,1,1,High Performer,Tinggi,1.0,0.115,0.285,0.6,0,Sudah Optimal,-,-
+12.0,13.0,13.0,3,0,0,0,Passive Average,Tinggi,0.937,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+11.0,11.0,11.0,1,0,1,1,Struggling but Diligent,Sedang,0.882,0.115,0.585,0.3,1,Tambah Jam Belajar,-,-
+11.0,9.0,10.0,2,8,0,1,Struggling but Diligent,Rendah,0.831,0.587,0.303,0.11,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Kurangi Absensi
+11.0,11.0,10.0,3,0,1,0,Low Engagement,Tinggi,0.939,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+10.0,9.0,9.0,1,0,1,0,Low Engagement,Rendah,0.875,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+16.0,17.0,18.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+15.0,17.0,17.0,2,0,1,1,High Performer,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+11.0,9.0,10.0,2,1,0,0,Low Engagement,Tinggi,0.907,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+7.0,7.0,7.0,2,9,1,0,Low Engagement,Rendah,0.854,0.359,0.301,0.34,2,Kurangi Absensi,Ikut Aktivitas Positif,-
+8.0,6.0,8.0,1,0,0,1,Struggling but Diligent,Sedang,0.87,0.115,0.585,0.3,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+7.0,6.0,7.0,1,2,0,0,Low Engagement,Rendah,0.846,0.359,0.301,0.34,4,Kurangi Alkohol Weekend,Tambah Jam Belajar,Ikut Aktivitas Positif
+9.0,8.0,10.0,2,8,0,0,Low Engagement,Rendah,0.833,0.359,0.301,0.34,4,Kurangi Alkohol Weekend,Kurangi Absensi,Ikut Aktivitas Positif
+14.0,16.0,16.0,2,0,0,1,Passive Average,Tinggi,0.888,0.089,0.391,0.519,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+14.0,14.0,15.0,1,0,0,1,Passive Average,Sedang,0.856,0.115,0.585,0.3,3,Kurangi Alkohol Weekend,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga
+8.0,5.0,8.0,2,8,1,0,Low Engagement,Rendah,0.849,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Kurangi Absensi,Ikut Aktivitas Positif
+8.0,7.0,12.0,2,0,0,1,Struggling but Diligent,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+6.0,8.0,8.0,2,6,1,0,Low Engagement,Rendah,0.865,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+8.0,10.0,10.0,2,0,1,1,Struggling but Diligent,Tinggi,0.921,0.115,0.285,0.6,0,Sudah Optimal,-,-
+8.0,8.0,8.0,2,4,1,0,Low Engagement,Rendah,0.89,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+5.0,6.0,6.0,4,2,1,1,Struggling but Diligent,Sedang,0.789,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+7.0,9.0,8.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+15.0,14.0,16.0,3,0,1,0,High Performer,Tinggi,0.931,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+13.0,14.0,14.0,1,1,0,0,Passive Average,Sedang,0.872,0.305,0.518,0.177,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+10.0,9.0,10.0,3,0,0,0,Low Engagement,Tinggi,0.914,0.089,0.391,0.519,3,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+9.0,9.0,9.0,1,5,1,0,Low Engagement,Rendah,0.857,0.359,0.301,0.34,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+11.0,11.0,11.0,1,1,1,0,Low Engagement,Rendah,0.873,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+7.0,10.0,9.0,1,8,1,1,Struggling but Diligent,Rendah,0.741,0.587,0.303,0.11,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+10.0,10.0,10.0,2,0,0,0,Low Engagement,Tinggi,0.858,0.089,0.391,0.519,4,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+9.0,7.0,8.0,2,2,0,0,Low Engagement,Rendah,0.867,0.359,0.301,0.34,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+14.0,15.0,16.0,2,0,0,0,Passive Average,Tinggi,0.909,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+11.0,12.0,12.0,1,0,1,0,Low Engagement,Rendah,0.828,0.485,0.303,0.211,4,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+9.0,11.0,10.0,2,11,1,1,Struggling but Diligent,Rendah,0.826,0.359,0.301,0.34,2,Kurangi Absensi,Kurangi Alkohol Weekend,-
+13.0,14.0,14.0,4,8,1,1,High Performer,Rendah,0.868,0.587,0.303,0.11,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+12.0,13.0,12.0,1,11,0,1,Passive Average,Rendah,0.815,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Absensi,Tingkatkan Dukungan Keluarga
+11.0,11.0,11.0,3,2,1,0,Low Engagement,Sedang,0.911,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+9.0,10.0,10.0,2,8,1,1,Struggling but Diligent,Rendah,0.857,0.587,0.303,0.11,2,Kurangi Alkohol Hari Kerja,Kurangi Absensi,-
+9.0,11.0,11.0,1,5,0,0,Low Engagement,Sedang,0.848,0.422,0.423,0.155,4,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+11.0,9.0,11.0,2,0,0,0,Low Engagement,Tinggi,0.909,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+10.0,11.0,12.0,3,1,1,0,Low Engagement,Sedang,0.888,0.0,1.0,0.0,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+9.0,9.0,8.0,1,2,0,1,Struggling but Diligent,Rendah,0.866,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+12.0,11.0,12.0,1,2,0,1,Passive Average,Sedang,0.838,0.422,0.423,0.155,4,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar,Kurangi Alkohol Weekend
+8.0,9.0,8.0,2,8,1,1,Struggling but Diligent,Rendah,0.813,0.587,0.303,0.11,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+13.0,15.0,16.0,2,0,1,0,High Performer,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+10.0,11.0,11.0,1,0,0,0,Low Engagement,Sedang,0.869,0.305,0.518,0.177,4,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+11.0,10.0,11.0,2,2,0,1,Struggling but Diligent,Rendah,0.908,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+17.0,18.0,18.0,2,0,1,0,High Performer,Tinggi,0.882,0.115,0.285,0.6,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+12.0,13.0,13.0,2,0,1,0,High Performer,Tinggi,0.894,0.115,0.285,0.6,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+13.0,14.0,13.0,2,0,1,0,High Performer,Tinggi,0.894,0.115,0.285,0.6,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+9.0,9.0,10.0,2,2,1,1,Struggling but Diligent,Sedang,0.845,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,-
+11.0,11.0,12.0,1,4,0,0,Low Engagement,Rendah,0.865,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+10.0,11.0,10.0,1,3,1,1,Struggling but Diligent,Sedang,0.865,0.422,0.423,0.155,2,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,-
+13.0,14.0,13.0,3,5,1,0,High Performer,Tinggi,0.911,0.203,0.312,0.485,1,Ikut Aktivitas Positif,-,-
+9.0,10.0,11.0,1,4,0,0,Low Engagement,Sedang,0.831,0.422,0.423,0.155,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+7.0,9.0,10.0,2,2,1,1,Struggling but Diligent,Rendah,0.916,0.359,0.301,0.34,0,Sudah Optimal,-,-
+8.0,13.0,10.0,1,0,0,1,Struggling but Diligent,Sedang,0.817,0.115,0.585,0.3,4,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar
+12.0,12.0,13.0,1,0,1,0,Low Engagement,Rendah,0.879,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+10.0,9.0,10.0,1,0,1,1,Struggling but Diligent,Sedang,0.871,0.115,0.585,0.3,2,Tambah Jam Belajar,Kurangi Alkohol Weekend,-
+10.0,9.0,10.0,2,6,1,1,Struggling but Diligent,Rendah,0.854,0.359,0.301,0.34,1,Kurangi Alkohol Weekend,-,-
+11.0,13.0,12.0,2,0,0,1,Passive Average,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+7.0,11.0,12.0,1,0,0,1,Struggling but Diligent,Sedang,0.862,0.115,0.585,0.3,4,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+11.0,9.0,10.0,1,2,0,0,Low Engagement,Sedang,0.852,0.422,0.423,0.155,5,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+10.0,10.0,9.0,1,0,0,1,Struggling but Diligent,Sedang,0.848,0.115,0.585,0.3,4,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+9.0,7.0,9.0,1,2,1,0,Low Engagement,Sedang,0.853,0.422,0.423,0.155,4,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+4.0,11.0,12.0,1,0,0,0,Low Engagement,Sedang,0.866,0.305,0.518,0.177,4,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+6.0,11.0,9.0,1,4,0,1,Struggling but Diligent,Rendah,0.872,0.359,0.301,0.34,2,Tambah Jam Belajar,Tingkatkan Dukungan Keluarga,-
+4.0,8.0,8.0,2,9,1,1,Struggling but Diligent,Rendah,0.846,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Kurangi Absensi,-
+7.0,8.0,8.0,1,6,1,1,Struggling but Diligent,Sedang,0.826,0.422,0.423,0.155,3,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja
+8.0,9.0,9.0,1,4,0,1,Struggling but Diligent,Rendah,0.858,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+5.0,5.0,7.0,2,8,1,1,Struggling but Diligent,Rendah,0.871,0.359,0.301,0.34,1,Kurangi Absensi,-,-
+7.0,9.0,10.0,1,9,1,1,Struggling but Diligent,Rendah,0.833,0.359,0.301,0.34,2,Tambah Jam Belajar,Kurangi Absensi,-
+8.0,11.0,10.0,1,12,1,0,Low Engagement,Rendah,0.777,0.817,0.183,0.0,5,Kurangi Alkohol Weekend,Tambah Jam Belajar,Kurangi Absensi
+10.0,11.0,10.0,1,8,1,0,Low Engagement,Rendah,0.793,0.587,0.303,0.11,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+9.0,10.0,11.0,1,8,1,0,Low Engagement,Rendah,0.739,0.587,0.303,0.11,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+10.0,9.0,11.0,2,8,0,0,Low Engagement,Rendah,0.82,0.587,0.303,0.11,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+8.0,9.0,10.0,2,4,1,0,Low Engagement,Sedang,0.868,0.422,0.423,0.155,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+9.0,10.0,9.0,1,0,0,0,Low Engagement,Sedang,0.857,0.305,0.518,0.177,5,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+8.0,9.0,10.0,1,4,1,0,Low Engagement,Sedang,0.827,0.422,0.423,0.155,4,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar,Kurangi Alkohol Weekend
+6.0,8.0,8.0,2,2,1,0,Low Engagement,Rendah,0.905,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+6.0,8.0,7.0,1,0,1,0,Low Engagement,Rendah,0.879,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+8.0,6.0,12.0,1,0,0,0,Low Engagement,Sedang,0.878,0.305,0.518,0.177,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+10.0,11.0,11.0,1,0,1,0,Low Engagement,Rendah,0.879,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+8.0,7.0,8.0,3,5,1,0,Low Engagement,Sedang,0.893,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+8.0,8.0,12.0,2,0,1,1,Struggling but Diligent,Tinggi,0.9,0.115,0.285,0.6,1,Kurangi Alkohol Weekend,-,-
+7.0,6.0,8.0,2,3,1,1,Struggling but Diligent,Rendah,0.905,0.359,0.301,0.34,0,Sudah Optimal,-,-
+8.0,10.0,9.0,1,0,1,0,Low Engagement,Rendah,0.879,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+7.0,10.0,10.0,1,0,0,0,Low Engagement,Sedang,0.878,0.305,0.518,0.177,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+7.0,8.0,7.0,2,3,0,1,Struggling but Diligent,Sedang,0.892,0.422,0.423,0.155,2,Kurangi Alkohol Hari Kerja,Tingkatkan Dukungan Keluarga,-
+12.0,13.0,14.0,2,2,0,1,Passive Average,Rendah,0.914,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+11.0,12.0,13.0,1,0,1,0,Low Engagement,Rendah,0.879,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+12.0,13.0,14.0,2,0,0,0,Passive Average,Tinggi,0.903,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+18.0,18.0,18.0,2,0,0,1,Passive Average,Tinggi,0.913,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+17.0,17.0,17.0,1,3,1,1,High Performer,Rendah,0.877,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+17.0,18.0,18.0,2,0,1,0,High Performer,Tinggi,0.905,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+9.0,11.0,12.0,2,0,0,1,Struggling but Diligent,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+10.0,11.0,11.0,1,8,1,0,Low Engagement,Rendah,0.739,0.587,0.303,0.11,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+12.0,13.0,14.0,1,5,1,1,High Performer,Rendah,0.867,0.359,0.301,0.34,1,Tambah Jam Belajar,-,-
+12.0,13.0,14.0,1,4,0,0,Passive Average,Sedang,0.814,0.422,0.423,0.155,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+8.0,8.0,10.0,2,4,1,0,Low Engagement,Rendah,0.895,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+11.0,12.0,13.0,3,0,0,0,Passive Average,Sedang,0.888,0.249,0.534,0.217,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+5.0,11.0,12.0,2,0,0,1,Struggling but Diligent,Tinggi,0.919,0.089,0.391,0.519,1,Tingkatkan Dukungan Keluarga,-,-
+9.0,10.0,10.0,2,2,0,0,Low Engagement,Rendah,0.899,0.359,0.301,0.34,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+5.0,11.0,12.0,1,0,0,0,Low Engagement,Sedang,0.857,0.305,0.518,0.177,5,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+18.0,18.0,18.0,4,0,0,0,Passive Average,Tinggi,0.894,0.089,0.391,0.519,3,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+11.0,11.0,12.0,2,5,0,1,Struggling but Diligent,Rendah,0.891,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+8.0,10.0,11.0,2,2,0,0,Low Engagement,Rendah,0.899,0.359,0.301,0.34,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+11.0,11.0,12.0,2,0,1,0,Low Engagement,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+8.0,11.0,12.0,2,0,1,1,Struggling but Diligent,Sedang,0.88,0.0,1.0,0.0,1,Kurangi Alkohol Weekend,-,-
+14.0,14.0,15.0,3,5,0,0,Passive Average,Tinggi,0.91,0.203,0.312,0.485,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+10.0,11.0,11.0,2,4,1,1,Struggling but Diligent,Rendah,0.885,0.359,0.301,0.34,1,Kurangi Alkohol Weekend,-,-
+10.0,10.0,10.0,2,0,1,0,Low Engagement,Tinggi,0.91,0.115,0.285,0.6,1,Ikut Aktivitas Positif,-,-
+12.0,12.0,12.0,2,2,1,1,Struggling but Diligent,Rendah,0.91,0.359,0.301,0.34,0,Sudah Optimal,-,-
+15.0,14.0,15.0,2,0,0,0,Passive Average,Tinggi,0.903,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+14.0,13.0,14.0,1,2,0,0,Passive Average,Rendah,0.869,0.359,0.301,0.34,3,Tambah Jam Belajar,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+19.0,17.0,18.0,3,0,0,0,Passive Average,Tinggi,0.937,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+16.0,15.0,15.0,2,0,0,0,Passive Average,Sedang,0.872,0.249,0.534,0.217,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+13.0,12.0,13.0,2,6,1,0,High Performer,Rendah,0.865,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,-
+15.0,14.0,15.0,2,4,1,1,High Performer,Rendah,0.905,0.359,0.301,0.34,0,Sudah Optimal,-,-
+13.0,13.0,13.0,2,0,0,0,Passive Average,Tinggi,0.903,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+8.0,10.0,9.0,2,0,1,0,Low Engagement,Sedang,0.865,0.0,1.0,0.0,3,Kurangi Alkohol Weekend,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif
+15.0,16.0,16.0,3,0,0,0,Passive Average,Tinggi,0.914,0.089,0.391,0.519,3,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+8.0,8.0,9.0,1,0,1,0,Low Engagement,Rendah,0.875,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+10.0,10.0,10.0,1,0,1,0,Low Engagement,Rendah,0.875,0.485,0.303,0.211,2,Tambah Jam Belajar,Ikut Aktivitas Positif,-
+7.0,5.0,12.0,2,0,1,0,Low Engagement,Tinggi,0.837,0.115,0.285,0.6,2,Kurangi Alkohol Hari Kerja,Ikut Aktivitas Positif,-
+9.0,10.0,10.0,1,3,1,1,Struggling but Diligent,Sedang,0.855,0.422,0.423,0.155,3,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend
+10.0,11.0,12.0,3,8,0,1,Struggling but Diligent,Tinggi,0.889,0.203,0.312,0.485,2,Kurangi Absensi,Tingkatkan Dukungan Keluarga,-
+7.0,8.0,9.0,1,4,0,1,Struggling but Diligent,Rendah,0.858,0.359,0.301,0.34,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+15.0,17.0,17.0,3,0,0,0,Passive Average,Tinggi,0.937,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+10.0,11.0,12.0,3,4,0,0,Low Engagement,Tinggi,0.912,0.203,0.312,0.485,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+7.0,8.0,9.0,2,4,1,0,Low Engagement,Rendah,0.895,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+13.0,14.0,14.0,2,1,0,1,Passive Average,Sedang,0.847,0.249,0.534,0.217,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+16.0,16.0,16.0,2,1,0,0,Passive Average,Tinggi,0.902,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+8.0,9.0,9.0,2,10,1,1,Struggling but Diligent,Rendah,0.828,0.587,0.303,0.11,3,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Kurangi Absensi
+17.0,18.0,19.0,2,4,0,1,Passive Average,Rendah,0.865,0.359,0.301,0.34,2,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga,-
+7.0,7.0,12.0,1,0,0,1,Struggling but Diligent,Sedang,0.87,0.115,0.585,0.3,3,Tambah Jam Belajar,Kurangi Alkohol Weekend,Tingkatkan Dukungan Keluarga
+14.0,15.0,16.0,2,4,0,1,Passive Average,Rendah,0.903,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+5.0,8.0,12.0,1,0,0,0,Low Engagement,Sedang,0.864,0.305,0.518,0.177,4,Tambah Jam Belajar,Kurangi Alkohol Weekend,Ikut Aktivitas Positif
+7.0,7.0,12.0,1,0,0,0,Low Engagement,Sedang,0.814,0.305,0.518,0.177,5,Kurangi Alkohol Hari Kerja,Tambah Jam Belajar,Kurangi Alkohol Weekend
+14.0,17.0,15.0,3,0,0,0,Passive Average,Tinggi,0.911,0.089,0.391,0.519,3,Kurangi Alkohol Weekend,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga
+6.0,9.0,11.0,2,0,0,0,Low Engagement,Tinggi,0.909,0.089,0.391,0.519,2,Ikut Aktivitas Positif,Tingkatkan Dukungan Keluarga,-
+7.0,9.0,10.0,1,4,1,1,Struggling but Diligent,Sedang,0.86,0.422,0.423,0.155,2,Tambah Jam Belajar,Kurangi Alkohol Hari Kerja,-
+10.0,11.0,10.0,3,4,0,1,Struggling but Diligent,Tinggi,0.924,0.203,0.312,0.485,1,Tingkatkan Dukungan Keluarga,-,-
+15.0,15.0,16.0,2,4,1,0,High Performer,Rendah,0.895,0.359,0.301,0.34,1,Ikut Aktivitas Positif,-,-
+11.0,12.0,9.0,2,6,0,1,Struggling but Diligent,Rendah,0.888,0.359,0.301,0.34,1,Tingkatkan Dukungan Keluarga,-,-
+10.0,10.0,10.0,1,6,0,0,Low Engagement,Sedang,0.805,0.422,0.423,0.155,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar
+10.0,11.0,11.0,1,4,0,0,Low Engagement,Sedang,0.814,0.422,0.423,0.155,5,Kurangi Alkohol Hari Kerja,Kurangi Alkohol Weekend,Tambah Jam Belajar

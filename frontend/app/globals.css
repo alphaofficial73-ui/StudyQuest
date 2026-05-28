@@ -1,0 +1,113 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+:root {
+  --ease-pixel: steps(6, end);
+  --ease-pixel-quick: steps(3, end);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background: oklch(0.97 0.025 80);
+  color-scheme: light;
+  scroll-behavior: smooth;
+  /* Prevent zoom on form input focus (Vercel guideline) */
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  background: oklch(0.97 0.025 80);
+  color: oklch(0.18 0.025 60);
+  font-family: var(--font-pixelify), system-ui, sans-serif;
+  /* Pixel-perfect rendering for images */
+  image-rendering: pixelated;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Crisp pixel rendering for SVG icons + images globally */
+img, svg.pixel-art {
+  image-rendering: pixelated;
+}
+
+/* Vercel guideline — manipulation touch-action */
+button, a, [role="button"] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Focus visible (Vercel a11y) */
+*:focus-visible {
+  outline: 3px solid oklch(0.65 0.20 85);
+  outline-offset: 2px;
+}
+
+/* Pixel button tactile press (Emil + pixel feel) */
+.pixel-press {
+  transition: transform 80ms steps(2), box-shadow 80ms steps(2);
+}
+.pixel-press:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 0 oklch(0.18 0.025 60) !important;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Scrollbar — chunky pixel style */
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track {
+  background: oklch(0.94 0.035 80);
+  border: 1px solid oklch(0.35 0.035 60);
+}
+::-webkit-scrollbar-thumb {
+  background: oklch(0.66 0.020 60);
+  border: 2px solid oklch(0.35 0.035 60);
+}
+::-webkit-scrollbar-thumb:hover { background: oklch(0.55 0.025 60); }
+
+/* Form input color-scheme reset */
+input, select, textarea { color-scheme: light; }
+
+/* Selection — gold highlight */
+::selection {
+  background: oklch(0.82 0.18 85 / 0.5);
+  color: oklch(0.18 0.025 60);
+}
+
+/* Heading scroll margin (Vercel guideline) */
+h1, h2, h3, h4, h5, h6 {
+  scroll-margin-top: 5rem;
+  text-wrap: balance;
+}
+
+/* Disable text-size adjust on inputs */
+input, select, textarea { font-family: inherit; }
+
+/* Pixel-art-friendly checkered background pattern */
+.parchment-bg {
+  background-color: oklch(0.97 0.025 80);
+  background-image:
+    radial-gradient(oklch(0.88 0.045 75) 1px, transparent 1px),
+    radial-gradient(oklch(0.88 0.045 75) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+/* Pixel character sprite container */
+.pixel-sprite {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
